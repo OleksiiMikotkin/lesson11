@@ -1,0 +1,6 @@
+pandas
+langgraph>=0.2.50
+python-dotenv>=1.0
+openai>=1.50
+langsmith[claude-agent-sdk]
+streamlit>=1.40

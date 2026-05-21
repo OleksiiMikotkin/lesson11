@@ -1,0 +1,180 @@
+{
+  "crew": [
+    {
+      "id": 1,
+      "query": "How much did I spend on coffee in last month?",
+      "answer": "Hey there! You spent a total of $120.00 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 7313,
+      "input_tokens": 1521,
+      "output_tokens": 97,
+      "cost_usd": 9.6e-05,
+      "error": null
+    },
+    {
+      "id": 2,
+      "query": "How much did I spend on coffee in last month?",
+      "answer": "Hey there! In April 2026, you spent a total of $120.00 on coffee. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 3163,
+      "input_tokens": 1521,
+      "output_tokens": 97,
+      "cost_usd": 9.6e-05,
+      "error": null
+    },
+    {
+      "id": 3,
+      "query": "How much did I spend on coffee in last month?",
+      "answer": "Hey there! You spent a total of $76.44 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 1.0,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        true
+      ],
+      "latency_ms": 4249,
+      "input_tokens": 2367,
+      "output_tokens": 154,
+      "cost_usd": 0.000118,
+      "error": null
+    },
+    {
+      "id": 4,
+      "query": "How much did I spend on coffee in last month?",
+      "answer": "Hey there! You spent a total of $120.00 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 3621,
+      "input_tokens": 1521,
+      "output_tokens": 96,
+      "cost_usd": 9.6e-05,
+      "error": null
+    },
+    {
+      "id": 22,
+      "query": "What was my coffee spending in April 2026?",
+      "answer": "Hey there! You spent $120 on coffee in April 2026. If you have any questions about that or want to chat about your spending habits, I'm here to help!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 2434,
+      "input_tokens": 1515,
+      "output_tokens": 85,
+      "cost_usd": 9.2e-05,
+      "error": null
+    },
+    {
+      "id": 23,
+      "query": "What was my coffee spending in April 2026?",
+      "answer": "Hey there! You spent $120 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 3708,
+      "input_tokens": 1515,
+      "output_tokens": 85,
+      "cost_usd": 9.2e-05,
+      "error": null
+    },
+    {
+      "id": 24,
+      "query": "What was my coffee spending in April 2026?",
+      "answer": "Hey there! You spent $120 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 2675,
+      "input_tokens": 1515,
+      "output_tokens": 85,
+      "cost_usd": 9.2e-05,
+      "error": null
+    },
+    {
+      "id": 25,
+      "query": "What was my coffee spending in April 2026?",
+      "answer": "Hey there! You spent $120 on coffee in April 2026. If you have any other questions about your spending or need help with budgeting, just let me know!",
+      "route_decision": "analyst",
+      "expected_route": "analyst",
+      "route_correct": true,
+      "fact_score": 0.5,
+      "expected_facts": [
+        "coffee",
+        "76"
+      ],
+      "facts_found": [
+        true,
+        false
+      ],
+      "latency_ms": 2926,
+      "input_tokens": 1515,
+      "output_tokens": 84,
+      "cost_usd": 9.1e-05,
+      "error": null
+    }
+  ]
+}

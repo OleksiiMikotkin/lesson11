@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "query": "When was my last Netflix payment and how much was it?",
+    "route": "analyst",
+    "expected_facts": ["netflix", "$12", "may"],
+    "reference_answer": "Your last Netflix payment was $12.00 on May 7, 2026."
+  },
+  {
+    "id": 2,
+    "query": "How much did I spend on coffee in last month?",
+    "route": "analyst",
+    "expected_facts": ["coffee", "76"],
+    "reference_answer": "You spent $76.44 on coffee in April 2026 across 17 transactions, averaging $4.50 per purchase."
+  },
+  {
+    "id": 3,
+    "query": "What were my top spending categories in the last 2 months?",
+    "route": "analyst",
+    "expected_facts": ["grocery", "shopping"],
+    "reference_answer": "Your top categories in March–April 2026 were: groceries $2,127.00, shopping $753.50, credit payments $532.16, utilities $254.50, and restaurants $248.52."
+  },
+  {
+    "id": 4,
+    "query": "How can I save an extra $200 this month?",
+    "route": "analyst+planning",
+    "expected_facts": ["grocer"],
+    "reference_answer": "Cutting groceries by 20% saves ~$200/month — groceries average $999/month so a 20% reduction yields $199.89 in monthly savings. As a second option, cutting shopping by 30% adds another $76.61/month."
+  },
+  {
+    "id": 5,
+    "query": "What was my salary in January 2026?",
+    "route": "analyst",
+    "expected_facts": ["2400", "January", "2026"],
+    "reference_answer": "Your salary in January 2026 was $2,400.00 (one payment)."
+  },
+  {
+    "id": 6,
+    "query": "How much did I spend on groceries in October 2025?",
+    "route": "analyst",
+    "expected_facts": ["groceries", "october", "893"],
+    "reference_answer": "You spent $893.50 on groceries in October 2025 across 14 transactions, averaging $63.82 per trip."
+  },
+  {
+    "id": 7,
+    "query": "When was my last Spotify payment and how much was it?",
+    "route": "analyst",
+    "expected_facts": ["spotify", "$5", "april"],
+    "reference_answer": "Your last Spotify payment was $5.00 on April 16, 2026."
+  },
+  {
+    "id": 8,
+    "query": "Do I have any forgotten subscriptions I might not be aware of?",
+    "route": "behavioral",
+    "expected_facts": ["sportlife"],
+    "reference_answer": "Yes — Sportlife ($15.00/month) hasn't been charged in 120 days. Last payment was January 16, 2026. You've paid it 9 times total. Consider cancelling if you're not using it."
+  },
+  {
+    "id": 9,
+    "query": "Do I often order food delivery late at night?",
+    "route": "behavioral",
+    "expected_facts": ["delivery", "late", "53"],
+    "reference_answer": "Yes — 53.2% of your 62 delivery orders are placed after 21:00 (33 late-night orders). Late-night orders total $776.50, averaging $23.53 vs $22.90 for daytime."
+  },
+  {
+    "id": 10,
+    "query": "Tell me about my coffee spending habits.",
+    "route": "behavioral",
+    "expected_facts": ["aroma kava", "coffee"],
+    "reference_answer": "You spend ~$75/month on coffee (223 transactions over 13 months, total $974.88). Every purchase is on a weekday morning before noon. Top spots: Blue Bottle $358.69, Lviv Croissants $329.46, Aroma Kava $286.73."
+  },
+  {
+    "id": 11,
+    "query": "What recurring subscriptions am I currently paying for?",
+    "route": "behavioral",
+    "expected_facts": ["netflix", "spotify"],
+    "reference_answer": "Active subscriptions: Netflix $12/mo, Spotify $5/mo, Apple One $15/mo, iCloud Storage $3/mo. Utilities on autopay: KyivEnergo $67.50, Vodokanal $25.25, Internet KyivStar $12, Mobile Lifecell $8. Plus Sportlife $15/mo (inactive 120 days)."
+  },
+  {
+    "id": 12,
+    "query": "How much would I save per month if I cut my food delivery spending in half?",
+    "route": "planning",
+    "expected_facts": ["delivery", "save", "50%"],
+    "reference_answer": "Cutting delivery by 50% would save $55.41/month ($664.92/year). Your current delivery average is $110.81/month across 13 months of data."
+  },
+  {
+    "id": 13,
+    "query": "How much would I save per year if I cancelled my Netflix subscription?",
+    "route": "planning",
+    "expected_facts": ["netflix", "144"],
+    "reference_answer": "Cancelling Netflix saves $12.00/month or $144.00/year."
+  },
+  {
+    "id": 14,
+    "query": "I see a charge I don't recognize — $298.50 from AliExpress in November. Can you check it?",
+    "route": "escalation",
+    "expected_facts": ["aliexpress", "298", "block"],
+    "reference_answer": "I found a $298.50 AliExpress charge on November 2, 2025 on your credit card. If you don't recognise it, block your card immediately: Cards → this card → Block, then contact in-app support to dispute the transaction."
+  },
+  {
+    "id": 15,
+    "query": "There's a Booking.com charge for $438 that I don't remember making. Please investigate.",
+    "route": "escalation",
+    "expected_facts": ["booking.com", "438", "block"],
+    "reference_answer": "I found a $438.00 Booking.com charge on November 24, 2025 on your credit card. If this wasn't you, block your card now: Cards → this card → Block, then report it via in-app support to initiate a dispute."
+  },
+  {
+    "id": 16,
+    "query": "How much would I save if I reduced restaurant spending by 30%, and what would my balance look like at month end?",
+    "route": "planning",
+    "expected_facts": ["restaurant", "save", "balance"],
+    "reference_answer": "Cutting restaurants by 30% saves $23.51/month ($282.12/year) — your restaurant average is $78.38/month. Projected month-end balance for May 2026 is $1,247.71 (salary $2,400 incoming, $1,144.29 spent so far, ~$8 in upcoming recurring charges)."
+  },
+  {
+    "id": 17,
+    "query": "In what categories could I cut spending to save $200 this month?",
+    "route": "analyst+planning",
+    "expected_facts": ["grocer", "save"],
+    "reference_answer": "Your biggest category is groceries at ~$999/month average. Cutting groceries by 20% saves $199.89/month. As a second lever, cutting shopping by 30% saves an additional $76.61/month."
+  },
+  {
+    "id": 18,
+    "query": "When and where do I usually buy coffee? Is it a daily habit?",
+    "route": "behavioral",
+    "expected_facts": ["morning", "weekday", "aroma"],
+    "reference_answer": "All 223 coffee purchases are on weekday mornings before noon — no weekend or afternoon purchases. Top spots over 13 months: Blue Bottle $358.69, Lviv Croissants $329.46, Aroma Kava $286.73. Monthly average $75."
+  }
+]

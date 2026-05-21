@@ -1,0 +1,849 @@
+date,merchant,amount,currency,category,account,recurring
+2025-05-16T08:36,Aroma Kava,-4.49,USD,coffee,main_debit,False
+2025-05-16T20:36,KyivPass,-8,USD,transport,main_debit,False
+2025-05-16T21:01,Cinema City,-12.5,USD,entertainment,main_debit,False
+2025-05-17T18:44,Novus,-37.5,USD,groceries,main_debit,False
+2025-05-17T21:18,Bookstore,-5.66,USD,entertainment,main_debit,False
+2025-05-18T09:58,Bookstore,-5.37,USD,entertainment,main_debit,False
+2025-05-19T10:01,Lviv Croissants,-3.95,USD,coffee,main_debit,False
+2025-05-19T10:06,Puzata Hata,-11.0,USD,restaurants,main_debit,False
+2025-05-20T07:29,Aroma Kava,-2.67,USD,coffee,main_debit,False
+2025-05-20T22:00,Uklon,-6.78,USD,transport,main_debit,False
+2025-05-21T09:55,Aroma Kava,-3.94,USD,coffee,main_debit,False
+2025-05-22T08:38,Aroma Kava,-3.72,USD,coffee,main_debit,False
+2025-05-22T15:43,Uklon,-5.54,USD,transport,main_debit,False
+2025-05-23T08:17,Blue Bottle,-4.53,USD,coffee,main_debit,False
+2025-05-23T11:04,Comfy,-209.0,USD,shopping,main_debit,False
+2025-05-23T11:35,Uklon,-8.12,USD,transport,main_debit,False
+2025-05-23T17:24,Novus,-85.5,USD,groceries,main_debit,False
+2025-05-24T09:14,Silpo,-69.5,USD,groceries,main_debit,False
+2025-05-24T15:09,Spotify,-5,USD,subscriptions,main_debit,True
+2025-05-24T19:12,Kanapa,-52.0,USD,restaurants,main_debit,False
+2025-05-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-05-25T10:40,Bookstore,-19.17,USD,entertainment,main_debit,False
+2025-05-26T18:38,ATB,-17.5,USD,groceries,main_debit,False
+2025-05-26T22:19,Uklon,-9.45,USD,transport,main_debit,False
+2025-05-27T08:39,Aroma Kava,-4.24,USD,coffee,main_debit,False
+2025-05-28T08:18,Aroma Kava,-3.47,USD,coffee,main_debit,False
+2025-05-28T09:54,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-05-28T17:52,Auchan,-106.0,USD,groceries,main_debit,False
+2025-05-29T09:20,Blue Bottle,-4.49,USD,coffee,main_debit,False
+2025-05-29T21:39,Bolt,-5.0,USD,transport,main_debit,False
+2025-05-30T08:39,Aroma Kava,-2.97,USD,coffee,main_debit,False
+2025-05-30T10:02,Silpo,-58.5,USD,groceries,main_debit,False
+2025-05-31T14:51,Med Clinic,-57.0,USD,health,main_debit,False
+2025-05-31T23:51,Bolt Food,-11.5,USD,delivery,main_debit,False
+2025-06-01T10:58,Steam,-18.5,USD,entertainment,main_debit,False
+2025-06-01T14:22,Puzata Hata,-8.5,USD,restaurants,main_debit,False
+2025-06-01T20:45,Novus,-75.0,USD,groceries,main_debit,False
+2025-06-01T22:59,Rozetka,-92.5,USD,shopping,main_debit,False
+2025-06-02T08:52,Aroma Kava,-2.61,USD,coffee,main_debit,False
+2025-06-02T15:58,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-06-03T08:48,Lviv Croissants,-4.04,USD,coffee,main_debit,False
+2025-06-03T12:42,Uklon,-6.39,USD,transport,main_debit,False
+2025-06-04T07:48,Aroma Kava,-4.11,USD,coffee,main_debit,False
+2025-06-04T09:04,Uklon,-4.89,USD,transport,main_debit,False
+2025-06-04T10:51,Spotify,-5,USD,subscriptions,main_debit,True
+2025-06-04T18:20,ATB,-27.5,USD,groceries,main_debit,False
+2025-06-05T08:23,Blue Bottle,-5.37,USD,coffee,main_debit,False
+2025-06-06T07:18,Aroma Kava,-4.15,USD,coffee,main_debit,False
+2025-06-06T09:58,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-06-06T14:29,Bookstore,-7.39,USD,entertainment,main_debit,False
+2025-06-06T15:02,KyivEnergo,-44.0,USD,utilities,main_debit,True
+2025-06-06T22:54,Uber Eats,-17.0,USD,delivery,main_debit,False
+2025-06-07T18:36,Rozetka,-40.0,USD,shopping,main_debit,False
+2025-06-08T13:30,Bookstore,-13.1,USD,entertainment,main_debit,False
+2025-06-08T17:41,Puzata Hata,-14.0,USD,restaurants,main_debit,False
+2025-06-09T09:44,Aroma Kava,-4.3,USD,coffee,main_debit,False
+2025-06-09T18:17,Bolt,-11.49,USD,transport,main_debit,False
+2025-06-10T09:05,Aroma Kava,-2.82,USD,coffee,main_debit,False
+2025-06-10T13:51,Novus,-95.0,USD,groceries,main_debit,False
+2025-06-11T08:35,Lviv Croissants,-3.24,USD,coffee,main_debit,False
+2025-06-11T12:05,Bolt,-4.31,USD,transport,main_debit,False
+2025-06-11T19:23,Glovo,-14.0,USD,delivery,main_debit,False
+2025-06-12T09:13,Blue Bottle,-4.53,USD,coffee,main_debit,False
+2025-06-12T12:30,Apple One,-15,USD,subscriptions,main_debit,True
+2025-06-12T14:31,Novus,-63.0,USD,groceries,main_debit,False
+2025-06-12T15:29,ANC Pharmacy,-18.03,USD,health,main_debit,False
+2025-06-12T17:48,Uklon,-8.48,USD,transport,main_debit,False
+2025-06-12T20:19,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-06-14T13:13,Novus,-89.0,USD,groceries,main_debit,False
+2025-06-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2025-06-14T18:20,Vodokanal,-20.5,USD,utilities,main_debit,True
+2025-06-16T09:01,Silpo,-75.0,USD,groceries,main_debit,False
+2025-06-16T09:27,Aroma Kava,-3.98,USD,coffee,main_debit,False
+2025-06-17T08:18,Aroma Kava,-3.92,USD,coffee,main_debit,False
+2025-06-17T21:47,ATB,-43.0,USD,groceries,main_debit,False
+2025-06-18T09:44,Lviv Croissants,-4.73,USD,coffee,main_debit,False
+2025-06-18T15:08,Bolt,-9.04,USD,transport,main_debit,False
+2025-06-18T17:30,Auchan,-47.0,USD,groceries,main_debit,False
+2025-06-19T07:19,Aroma Kava,-2.68,USD,coffee,main_debit,False
+2025-06-19T13:52,Uklon,-9.96,USD,transport,main_debit,False
+2025-06-19T18:43,Novus,-85.0,USD,groceries,main_debit,False
+2025-06-20T08:27,Blue Bottle,-4.51,USD,coffee,main_debit,False
+2025-06-20T22:45,Bolt Food,-12.5,USD,delivery,main_debit,False
+2025-06-21T10:29,Puzata Hata,-14.5,USD,restaurants,main_debit,False
+2025-06-21T12:48,Netflix,-12,USD,subscriptions,main_debit,True
+2025-06-22T09:25,Cinema City,-12.0,USD,entertainment,main_debit,False
+2025-06-22T10:03,Auchan,-147.0,USD,groceries,main_debit,False
+2025-06-23T08:22,Lviv Croissants,-3.16,USD,coffee,main_debit,False
+2025-06-23T14:30,Bolt,-3.61,USD,transport,main_debit,False
+2025-06-23T17:48,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-06-23T22:28,Auchan,-57.5,USD,groceries,main_debit,False
+2025-06-24T07:40,Aroma Kava,-3.02,USD,coffee,main_debit,False
+2025-06-24T19:37,KyivPass,-8,USD,transport,main_debit,False
+2025-06-25T09:09,Bolt,-3.61,USD,transport,main_debit,False
+2025-06-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-06-25T20:32,Uber Eats,-34.5,USD,delivery,main_debit,False
+2025-06-26T08:53,Blue Bottle,-4.65,USD,coffee,main_debit,False
+2025-06-26T13:38,KyivPass,-8,USD,transport,main_debit,False
+2025-06-27T09:03,Blue Bottle,-5.5,USD,coffee,main_debit,False
+2025-06-27T18:17,KyivPass,-8,USD,transport,main_debit,False
+2025-06-27T22:43,Silpo,-88.0,USD,groceries,main_debit,False
+2025-06-28T12:29,ATB,-79.5,USD,groceries,main_debit,False
+2025-06-30T07:53,Aroma Kava,-4.07,USD,coffee,main_debit,False
+2025-06-30T10:58,KyivPass,-8,USD,transport,main_debit,False
+2025-06-30T21:20,Kyivska Perepichka,-5.29,USD,restaurants,main_debit,False
+2025-07-01T10:17,Lviv Croissants,-4.47,USD,coffee,main_debit,False
+2025-07-01T14:35,ANC Pharmacy,-29.96,USD,health,main_debit,False
+2025-07-01T20:23,Auchan,-142.5,USD,groceries,main_debit,False
+2025-07-02T08:40,Blue Bottle,-5.61,USD,coffee,main_debit,False
+2025-07-02T11:58,ATB,-31.5,USD,groceries,main_debit,False
+2025-07-02T19:30,Bolt,-6.88,USD,transport,main_debit,False
+2025-07-03T13:31,Silpo,-62.0,USD,groceries,main_debit,False
+2025-07-03T19:54,Uber Eats,-19.0,USD,delivery,main_debit,False
+2025-07-04T08:44,Lviv Croissants,-5.75,USD,coffee,main_debit,False
+2025-07-04T13:48,Silpo,-86.0,USD,groceries,main_debit,False
+2025-07-04T18:14,Uklon,-5.41,USD,transport,main_debit,False
+2025-07-04T22:26,Kyivska Perepichka,-3.12,USD,restaurants,main_debit,False
+2025-07-05T08:35,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-07-05T12:25,Apple One,-15,USD,subscriptions,main_debit,True
+2025-07-05T17:30,KyivEnergo,-83.0,USD,utilities,main_debit,True
+2025-07-06T12:40,Silpo,-62.5,USD,groceries,main_debit,False
+2025-07-06T14:22,Puzata Hata,-10.0,USD,restaurants,main_debit,False
+2025-07-06T22:14,H&M,-46.5,USD,shopping,main_debit,False
+2025-07-07T21:51,Novus,-31.0,USD,groceries,main_debit,False
+2025-07-08T07:20,Aroma Kava,-3.9,USD,coffee,main_debit,False
+2025-07-08T13:10,Auchan,-178.0,USD,groceries,main_debit,False
+2025-07-09T08:24,Aroma Kava,-4.24,USD,coffee,main_debit,False
+2025-07-09T11:27,Novus,-84.5,USD,groceries,main_debit,False
+2025-07-10T08:40,Aroma Kava,-2.76,USD,coffee,main_debit,False
+2025-07-10T22:28,KyivPass,-8,USD,transport,main_debit,False
+2025-07-11T09:29,Lviv Croissants,-4.57,USD,coffee,main_debit,False
+2025-07-11T19:02,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-07-11T19:21,Glovo,-12.5,USD,delivery,main_debit,False
+2025-07-12T15:21,Bookstore,-21.73,USD,entertainment,main_debit,False
+2025-07-12T19:07,Auchan,-93.5,USD,groceries,main_debit,False
+2025-07-12T21:25,Bolt Food,-28.5,USD,delivery,main_debit,False
+2025-07-13T09:40,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-07-14T07:52,Aroma Kava,-2.92,USD,coffee,main_debit,False
+2025-07-14T14:00,Credit Card Payment,-505.44,USD,credit_payment,main_debit,False
+2025-07-14T14:08,Vodokanal,-22.0,USD,utilities,main_debit,True
+2025-07-14T16:52,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-07-14T22:30,Bolt,-8.27,USD,transport,main_debit,False
+2025-07-15T08:37,Blue Bottle,-5.97,USD,coffee,main_debit,False
+2025-07-15T10:24,KyivPass,-8,USD,transport,main_debit,False
+2025-07-15T22:08,ATB,-25.5,USD,groceries,main_debit,False
+2025-07-16T09:49,Lviv Croissants,-3.75,USD,coffee,main_debit,False
+2025-07-16T12:05,KyivPass,-8,USD,transport,main_debit,False
+2025-07-16T17:22,Auchan,-149.0,USD,groceries,main_debit,False
+2025-07-17T10:00,Lviv Croissants,-3.26,USD,coffee,main_debit,False
+2025-07-17T16:16,KyivPass,-8,USD,transport,main_debit,False
+2025-07-17T20:01,ATB,-30.0,USD,groceries,main_debit,False
+2025-07-18T08:50,Lviv Croissants,-4.08,USD,coffee,main_debit,False
+2025-07-18T22:18,Uber Eats,-22.5,USD,delivery,main_debit,False
+2025-07-19T13:48,Kanapa,-42.0,USD,restaurants,main_debit,False
+2025-07-20T18:02,Cinema City,-11.0,USD,entertainment,main_debit,False
+2025-07-20T18:55,Silpo,-23.5,USD,groceries,main_debit,False
+2025-07-20T21:19,Uber Eats,-29.0,USD,delivery,main_debit,False
+2025-07-21T12:20,ATB,-17.5,USD,groceries,main_debit,False
+2025-07-21T20:53,Cinema City,-11.5,USD,entertainment,main_debit,False
+2025-07-22T20:39,Bolt,-6.06,USD,transport,main_debit,False
+2025-07-23T08:26,Lviv Croissants,-5.3,USD,coffee,main_debit,False
+2025-07-23T17:05,Silpo,-89.0,USD,groceries,main_debit,False
+2025-07-23T22:55,Netflix,-12,USD,subscriptions,main_debit,True
+2025-07-24T09:31,Blue Bottle,-5.23,USD,coffee,main_debit,False
+2025-07-24T15:23,Bolt,-7.47,USD,transport,main_debit,False
+2025-07-24T19:39,Spotify,-5,USD,subscriptions,main_debit,True
+2025-07-24T22:39,Silpo,-99.5,USD,groceries,main_debit,False
+2025-07-25T08:17,Aroma Kava,-4.01,USD,coffee,main_debit,False
+2025-07-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-07-27T13:32,Novus,-85.5,USD,groceries,main_debit,False
+2025-07-28T08:21,Blue Bottle,-4.09,USD,coffee,main_debit,False
+2025-07-29T08:25,Aroma Kava,-3.81,USD,coffee,main_debit,False
+2025-07-29T11:36,Novus,-54.0,USD,groceries,main_debit,False
+2025-07-30T08:16,Lviv Croissants,-5.85,USD,coffee,main_debit,False
+2025-07-30T09:01,Auchan,-148.5,USD,groceries,main_debit,False
+2025-07-30T12:19,Glovo,-31.0,USD,delivery,main_debit,False
+2025-07-31T08:01,Aroma Kava,-3.7,USD,coffee,main_debit,False
+2025-07-31T14:10,ATB,-35.0,USD,groceries,main_debit,False
+2025-08-01T07:04,Aroma Kava,-3.75,USD,coffee,main_debit,False
+2025-08-01T08:37,Bolt,-3.84,USD,transport,main_debit,False
+2025-08-01T21:10,Glovo,-30.0,USD,delivery,main_debit,False
+2025-08-01T22:06,Auchan,-116.0,USD,groceries,main_debit,False
+2025-08-02T11:06,Novus,-70.5,USD,groceries,main_debit,False
+2025-08-02T15:19,Bookstore,-12.56,USD,entertainment,main_debit,False
+2025-08-02T17:09,Kyivska Perepichka,-5.03,USD,restaurants,main_debit,False
+2025-08-04T10:54,Lviv Croissants,-4.6,USD,coffee,main_debit,False
+2025-08-04T15:59,Uklon,-3.82,USD,transport,main_debit,False
+2025-08-05T08:04,Blue Bottle,-6.34,USD,coffee,main_debit,False
+2025-08-05T12:30,KyivEnergo,-59.0,USD,utilities,main_debit,True
+2025-08-05T14:59,Bolt,-8.55,USD,transport,main_debit,False
+2025-08-05T17:41,Novus,-61.5,USD,groceries,main_debit,False
+2025-08-06T10:08,Lviv Croissants,-5.63,USD,coffee,main_debit,False
+2025-08-06T19:27,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-08-06T20:26,Netflix,-12,USD,subscriptions,main_debit,True
+2025-08-06T21:21,ATB,-68.5,USD,groceries,main_debit,False
+2025-08-07T10:34,Lviv Croissants,-3.13,USD,coffee,main_debit,False
+2025-08-07T14:28,ANC Pharmacy,-14.29,USD,health,main_debit,False
+2025-08-07T15:07,Bolt,-6.12,USD,transport,main_debit,False
+2025-08-08T15:18,KyivPass,-8,USD,transport,main_debit,False
+2025-08-10T19:40,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-08-11T08:23,Blue Bottle,-4.69,USD,coffee,main_debit,False
+2025-08-11T15:05,Bolt,-11.93,USD,transport,main_debit,False
+2025-08-12T08:31,ATB,-36.5,USD,groceries,main_debit,False
+2025-08-12T10:09,Uklon,-4.64,USD,transport,main_debit,False
+2025-08-12T21:57,Vodokanal,-28.0,USD,utilities,main_debit,True
+2025-08-13T09:11,Blue Bottle,-4.5,USD,coffee,main_debit,False
+2025-08-13T09:59,Apple One,-15,USD,subscriptions,main_debit,True
+2025-08-13T17:01,Uklon,-3.47,USD,transport,main_debit,False
+2025-08-13T22:05,Silpo,-80.0,USD,groceries,main_debit,False
+2025-08-14T08:59,Blue Bottle,-5.84,USD,coffee,main_debit,False
+2025-08-14T11:57,Med Clinic,-98.5,USD,health,main_debit,False
+2025-08-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2025-08-14T19:30,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-08-14T19:57,Uklon,-5.04,USD,transport,main_debit,False
+2025-08-14T20:24,Uber Eats,-25.5,USD,delivery,main_debit,False
+2025-08-15T09:01,Blue Bottle,-6.48,USD,coffee,main_debit,False
+2025-08-15T16:02,Silpo,-99.5,USD,groceries,main_debit,False
+2025-08-16T08:07,Kanapa,-56.5,USD,restaurants,main_debit,False
+2025-08-16T12:17,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-08-17T13:54,Silpo,-51.5,USD,groceries,main_debit,False
+2025-08-18T08:52,Lviv Croissants,-4.23,USD,coffee,main_debit,False
+2025-08-18T16:23,Spotify,-5,USD,subscriptions,main_debit,True
+2025-08-18T21:25,Uklon,-7.34,USD,transport,main_debit,False
+2025-08-18T22:53,Kyivska Perepichka,-5.21,USD,restaurants,main_debit,False
+2025-08-19T08:54,Blue Bottle,-5.08,USD,coffee,main_debit,False
+2025-08-20T08:52,Lviv Croissants,-3.75,USD,coffee,main_debit,False
+2025-08-20T12:13,Bolt,-5.05,USD,transport,main_debit,False
+2025-08-20T13:40,Bolt Food,-24.0,USD,delivery,main_debit,False
+2025-08-21T08:59,Aroma Kava,-3.21,USD,coffee,main_debit,False
+2025-08-21T10:08,Kanapa,-36.0,USD,restaurants,main_debit,False
+2025-08-22T08:16,KyivPass,-8,USD,transport,main_debit,False
+2025-08-22T09:48,Aroma Kava,-4.47,USD,coffee,main_debit,False
+2025-08-23T19:26,Silpo,-101.5,USD,groceries,main_debit,False
+2025-08-24T14:58,ATB,-53.5,USD,groceries,main_debit,False
+2025-08-25T08:53,Blue Bottle,-5.21,USD,coffee,main_debit,False
+2025-08-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-08-25T20:11,KyivPass,-8,USD,transport,main_debit,False
+2025-08-26T10:06,Lviv Croissants,-3.4,USD,coffee,main_debit,False
+2025-08-26T11:46,KyivPass,-8,USD,transport,main_debit,False
+2025-08-27T09:15,Silpo,-68.5,USD,groceries,main_debit,False
+2025-08-27T09:58,Lviv Croissants,-3.44,USD,coffee,main_debit,False
+2025-08-27T16:59,KyivPass,-8,USD,transport,main_debit,False
+2025-08-28T16:11,Rozetka,-240.5,USD,shopping,main_debit,False
+2025-08-29T12:07,Cinema City,-9.5,USD,entertainment,main_debit,False
+2025-08-29T18:00,Auchan,-52.5,USD,groceries,main_debit,False
+2025-08-29T20:08,Uber Eats,-25.5,USD,delivery,main_debit,False
+2025-08-30T10:42,Novus,-86.5,USD,groceries,main_debit,False
+2025-08-31T16:54,Puzata Hata,-14.0,USD,restaurants,main_debit,False
+2025-09-01T08:47,ATB,-77.5,USD,groceries,main_debit,False
+2025-09-01T09:00,Lviv Croissants,-5.19,USD,coffee,main_debit,False
+2025-09-01T21:49,Uklon,-5.44,USD,transport,main_debit,False
+2025-09-02T08:17,Blue Bottle,-4.97,USD,coffee,main_debit,False
+2025-09-03T21:11,Rozetka,-62.5,USD,shopping,main_debit,False
+2025-09-04T08:53,Blue Bottle,-4.77,USD,coffee,main_debit,False
+2025-09-04T10:06,ATB,-25.5,USD,groceries,main_debit,False
+2025-09-05T14:17,Novus,-36.5,USD,groceries,main_debit,False
+2025-09-06T20:30,Auchan,-113.5,USD,groceries,main_debit,False
+2025-09-07T18:40,Bookstore,-18.51,USD,entertainment,main_debit,False
+2025-09-08T08:28,Aroma Kava,-4.01,USD,coffee,main_debit,False
+2025-09-08T09:25,Bolt,-9.07,USD,transport,main_debit,False
+2025-09-09T09:43,Blue Bottle,-5.56,USD,coffee,main_debit,False
+2025-09-10T09:02,Steam,-36.0,USD,entertainment,main_debit,False
+2025-09-10T09:05,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-09-10T09:50,Aroma Kava,-4.16,USD,coffee,main_debit,False
+2025-09-11T07:35,Aroma Kava,-3.34,USD,coffee,main_debit,False
+2025-09-11T09:41,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-09-11T13:06,Bolt,-3.58,USD,transport,main_debit,False
+2025-09-11T14:29,ATB,-61.5,USD,groceries,main_debit,False
+2025-09-11T21:59,Glovo,-17.0,USD,delivery,main_debit,False
+2025-09-12T07:29,Aroma Kava,-2.72,USD,coffee,main_debit,False
+2025-09-12T12:06,Netflix,-12,USD,subscriptions,main_debit,True
+2025-09-12T14:18,Bolt,-11.6,USD,transport,main_debit,False
+2025-09-13T09:52,ATB,-37.0,USD,groceries,main_debit,False
+2025-09-13T10:04,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-09-13T11:16,Kyivska Perepichka,-5.4,USD,restaurants,main_debit,False
+2025-09-13T16:29,KyivEnergo,-54.0,USD,utilities,main_debit,True
+2025-09-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2025-09-14T18:05,Vodokanal,-17.5,USD,utilities,main_debit,True
+2025-09-15T08:57,Lviv Croissants,-3.41,USD,coffee,main_debit,False
+2025-09-15T17:43,ATB,-37.0,USD,groceries,main_debit,False
+2025-09-16T08:11,Blue Bottle,-6.49,USD,coffee,main_debit,False
+2025-09-16T12:47,Spotify,-5,USD,subscriptions,main_debit,True
+2025-09-16T15:15,Bolt,-11.69,USD,transport,main_debit,False
+2025-09-16T20:49,Apple One,-15,USD,subscriptions,main_debit,True
+2025-09-17T07:09,Aroma Kava,-4.31,USD,coffee,main_debit,False
+2025-09-18T07:46,Aroma Kava,-2.73,USD,coffee,main_debit,False
+2025-09-18T08:20,Kanapa,-67.0,USD,restaurants,main_debit,False
+2025-09-18T11:03,KyivPass,-8,USD,transport,main_debit,False
+2025-09-19T09:21,Lviv Croissants,-3.41,USD,coffee,main_debit,False
+2025-09-19T21:30,Auchan,-178.0,USD,groceries,main_debit,False
+2025-09-20T13:22,Silpo,-38.5,USD,groceries,main_debit,False
+2025-09-22T08:43,Aroma Kava,-2.74,USD,coffee,main_debit,False
+2025-09-23T08:45,Aroma Kava,-3.05,USD,coffee,main_debit,False
+2025-09-23T12:09,Uklon,-5.85,USD,transport,main_debit,False
+2025-09-24T08:41,Blue Bottle,-4.68,USD,coffee,main_debit,False
+2025-09-24T10:46,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-09-24T18:23,KyivPass,-8,USD,transport,main_debit,False
+2025-09-25T08:22,Lviv Croissants,-3.45,USD,coffee,main_debit,False
+2025-09-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-09-25T18:53,Silpo,-114.5,USD,groceries,main_debit,False
+2025-09-26T08:55,Lviv Croissants,-5.81,USD,coffee,main_debit,False
+2025-09-26T11:09,ATB,-15.5,USD,groceries,main_debit,False
+2025-09-27T10:11,Steam,-23.5,USD,entertainment,main_debit,False
+2025-09-27T11:41,Silpo,-85.0,USD,groceries,main_debit,False
+2025-09-28T10:22,Auchan,-160.0,USD,groceries,main_debit,False
+2025-09-29T10:55,Lviv Croissants,-3.76,USD,coffee,main_debit,False
+2025-09-29T16:43,Silpo,-55.5,USD,groceries,main_debit,False
+2025-09-30T09:18,Aroma Kava,-4.08,USD,coffee,main_debit,False
+2025-10-01T08:56,Blue Bottle,-5.72,USD,coffee,main_debit,False
+2025-10-01T12:17,KyivPass,-8,USD,transport,main_debit,False
+2025-10-01T19:25,Uber Eats,-34.5,USD,delivery,main_debit,False
+2025-10-01T21:44,ATB,-46.0,USD,groceries,main_debit,False
+2025-10-02T10:32,Lviv Croissants,-5.46,USD,coffee,main_debit,False
+2025-10-03T10:46,Lviv Croissants,-3.3,USD,coffee,main_debit,False
+2025-10-03T22:46,Glovo,-33.0,USD,delivery,main_debit,False
+2025-10-04T19:31,Silpo,-23.5,USD,groceries,main_debit,False
+2025-10-05T22:22,Uber Eats,-36.5,USD,delivery,main_debit,False
+2025-10-06T08:23,Lviv Croissants,-4.74,USD,coffee,main_debit,False
+2025-10-06T21:31,Vodokanal,-26.0,USD,utilities,main_debit,True
+2025-10-07T09:38,Blue Bottle,-6.47,USD,coffee,main_debit,False
+2025-10-07T20:03,Bolt,-4.59,USD,transport,main_debit,False
+2025-10-07T22:39,ATB,-45.5,USD,groceries,main_debit,False
+2025-10-08T08:43,Blue Bottle,-5.09,USD,coffee,main_debit,False
+2025-10-08T09:37,Uklon,-8.97,USD,transport,main_debit,False
+2025-10-08T21:57,KyivEnergo,-49.0,USD,utilities,main_debit,True
+2025-10-09T10:26,Lviv Croissants,-3.98,USD,coffee,main_debit,False
+2025-10-09T19:56,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-10-10T08:17,Blue Bottle,-5.35,USD,coffee,main_debit,False
+2025-10-10T08:51,Bolt,-8.91,USD,transport,main_debit,False
+2025-10-12T09:23,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-10-12T20:46,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-10-13T09:26,Aroma Kava,-2.63,USD,coffee,main_debit,False
+2025-10-13T11:58,Uklon,-9.08,USD,transport,main_debit,False
+2025-10-13T18:54,Silpo,-83.5,USD,groceries,main_debit,False
+2025-10-14T08:18,Aroma Kava,-2.57,USD,coffee,main_debit,False
+2025-10-14T12:08,Glovo,-24.0,USD,delivery,main_debit,False
+2025-10-14T12:18,Novus,-96.5,USD,groceries,main_debit,False
+2025-10-14T14:00,Credit Card Payment,-382.3,USD,credit_payment,main_debit,False
+2025-10-15T08:21,Lviv Croissants,-5.2,USD,coffee,main_debit,False
+2025-10-15T12:00,Kyivska Perepichka,-3.0,USD,restaurants,main_debit,False
+2025-10-15T13:49,Netflix,-12,USD,subscriptions,main_debit,True
+2025-10-15T21:48,Uklon,-8.15,USD,transport,main_debit,False
+2025-10-16T09:19,Blue Bottle,-5.82,USD,coffee,main_debit,False
+2025-10-16T10:06,KyivPass,-8,USD,transport,main_debit,False
+2025-10-17T08:50,Comfy,-193.0,USD,shopping,main_debit,False
+2025-10-17T12:05,Uklon,-3.66,USD,transport,main_debit,False
+2025-10-18T21:37,Auchan,-74.0,USD,groceries,main_debit,False
+2025-10-18T23:46,Glovo,-29.0,USD,delivery,main_debit,False
+2025-10-19T15:25,Comfy,-43.0,USD,shopping,main_debit,False
+2025-10-19T17:54,Kanapa,-29.0,USD,restaurants,main_debit,False
+2025-10-20T09:28,Blue Bottle,-5.59,USD,coffee,main_debit,False
+2025-10-21T08:43,Uklon,-4.74,USD,transport,main_debit,False
+2025-10-21T09:09,Apple One,-15,USD,subscriptions,main_debit,True
+2025-10-21T09:17,Aroma Kava,-3.86,USD,coffee,main_debit,False
+2025-10-21T09:52,Silpo,-98.0,USD,groceries,main_debit,False
+2025-10-22T19:44,KyivPass,-8,USD,transport,main_debit,False
+2025-10-22T21:26,Uber Eats,-15.5,USD,delivery,main_debit,False
+2025-10-23T08:50,Blue Bottle,-4.45,USD,coffee,main_debit,False
+2025-10-24T08:35,Blue Bottle,-4.04,USD,coffee,main_debit,False
+2025-10-24T09:41,Zara,-135.5,USD,shopping,main_debit,False
+2025-10-24T13:57,Bolt,-7.14,USD,transport,main_debit,False
+2025-10-24T16:49,Novus,-66.0,USD,groceries,main_debit,False
+2025-10-25T09:20,ATB,-25.0,USD,groceries,main_debit,False
+2025-10-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-10-25T11:11,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-10-26T08:26,Spotify,-5,USD,subscriptions,main_debit,True
+2025-10-26T16:39,ATB,-53.0,USD,groceries,main_debit,False
+2025-10-27T08:40,Lviv Croissants,-4.54,USD,coffee,main_debit,False
+2025-10-28T08:23,Lviv Croissants,-5.72,USD,coffee,main_debit,False
+2025-10-28T13:30,Auchan,-104.0,USD,groceries,main_debit,False
+2025-10-29T10:14,Lviv Croissants,-5.19,USD,coffee,main_debit,False
+2025-10-29T10:35,Novus,-37.0,USD,groceries,main_debit,False
+2025-10-30T08:52,Blue Bottle,-5.7,USD,coffee,main_debit,False
+2025-10-30T09:47,Bolt,-5.99,USD,transport,main_debit,False
+2025-10-30T14:24,Auchan,-85.5,USD,groceries,main_debit,False
+2025-10-31T09:10,Blue Bottle,-5.99,USD,coffee,main_debit,False
+2025-10-31T11:27,ATB,-56.0,USD,groceries,main_debit,False
+2025-11-01T10:45,Rozetka,-72.0,USD,shopping,main_debit,False
+2025-11-01T11:13,Auchan,-83.5,USD,groceries,main_debit,False
+2025-11-02T09:22,AliExpress,-298.5,USD,shopping,credit_card,False
+2025-11-02T18:47,Novus,-98.0,USD,groceries,main_debit,False
+2025-11-03T09:56,Aroma Kava,-2.71,USD,coffee,main_debit,False
+2025-11-03T13:22,KyivPass,-8,USD,transport,main_debit,False
+2025-11-04T07:23,Aroma Kava,-4.27,USD,coffee,main_debit,False
+2025-11-04T08:22,Spotify,-5,USD,subscriptions,main_debit,True
+2025-11-04T12:58,Uklon,-5.66,USD,transport,main_debit,False
+2025-11-04T17:48,Netflix,-12,USD,subscriptions,main_debit,True
+2025-11-05T09:57,Lviv Croissants,-4.14,USD,coffee,main_debit,False
+2025-11-05T19:47,Uklon,-8.36,USD,transport,main_debit,False
+2025-11-05T22:53,ATB,-31.0,USD,groceries,main_debit,False
+2025-11-06T09:43,Lviv Croissants,-3.09,USD,coffee,main_debit,False
+2025-11-06T21:12,KyivPass,-8,USD,transport,main_debit,False
+2025-11-07T08:11,Blue Bottle,-4.63,USD,coffee,main_debit,False
+2025-11-07T10:35,KyivEnergo,-70.0,USD,utilities,main_debit,True
+2025-11-07T12:25,Puzata Hata,-14.5,USD,restaurants,main_debit,False
+2025-11-07T16:28,KyivPass,-8,USD,transport,main_debit,False
+2025-11-07T20:04,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-11-08T14:06,Vodokanal,-25.5,USD,utilities,main_debit,True
+2025-11-09T20:12,Novus,-90.0,USD,groceries,main_debit,False
+2025-11-10T13:11,Uklon,-8.5,USD,transport,main_debit,False
+2025-11-10T14:54,ATB,-22.0,USD,groceries,main_debit,False
+2025-11-10T15:09,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-11-10T16:51,Apple One,-15,USD,subscriptions,main_debit,True
+2025-11-10T23:15,Bolt Food,-23.0,USD,delivery,main_debit,False
+2025-11-11T08:30,Blue Bottle,-5.25,USD,coffee,main_debit,False
+2025-11-11T10:30,Novus,-71.5,USD,groceries,main_debit,False
+2025-11-11T18:51,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-11-11T19:37,KyivPass,-8,USD,transport,main_debit,False
+2025-11-12T08:34,Lviv Croissants,-3.35,USD,coffee,main_debit,False
+2025-11-12T15:51,Silpo,-23.5,USD,groceries,main_debit,False
+2025-11-14T08:43,Lviv Croissants,-3.89,USD,coffee,main_debit,False
+2025-11-14T12:28,KyivPass,-8,USD,transport,main_debit,False
+2025-11-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2025-11-14T16:17,Cinema City,-13.0,USD,entertainment,main_debit,False
+2025-11-15T16:18,Auchan,-66.0,USD,groceries,main_debit,False
+2025-11-16T10:15,Novus,-84.5,USD,groceries,main_debit,False
+2025-11-17T09:58,Aroma Kava,-3.57,USD,coffee,main_debit,False
+2025-11-17T10:02,Uklon,-9.06,USD,transport,main_debit,False
+2025-11-17T19:31,Glovo,-23.0,USD,delivery,main_debit,False
+2025-11-18T07:01,Aroma Kava,-4.12,USD,coffee,main_debit,False
+2025-11-18T19:00,Uber Eats,-22.0,USD,delivery,main_debit,False
+2025-11-19T09:34,Blue Bottle,-5.8,USD,coffee,main_debit,False
+2025-11-20T18:00,Bolt,-8.69,USD,transport,main_debit,False
+2025-11-20T21:07,Glovo,-32.0,USD,delivery,main_debit,False
+2025-11-21T08:35,Lviv Croissants,-4.41,USD,coffee,main_debit,False
+2025-11-21T10:35,KyivPass,-8,USD,transport,main_debit,False
+2025-11-23T11:03,ATB,-72.5,USD,groceries,main_debit,False
+2025-11-24T09:50,Novus,-72.0,USD,groceries,main_debit,False
+2025-11-24T09:51,Booking.com,-438.0,USD,travel,credit_card,False
+2025-11-24T10:38,Lviv Croissants,-4.2,USD,coffee,main_debit,False
+2025-11-24T14:06,Med Clinic,-72.0,USD,health,main_debit,False
+2025-11-24T22:03,Bolt,-5.93,USD,transport,main_debit,False
+2025-11-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-11-25T14:16,ATB,-65.5,USD,groceries,main_debit,False
+2025-11-26T08:18,Lviv Croissants,-4.53,USD,coffee,main_debit,False
+2025-11-26T09:28,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-11-26T18:07,KyivPass,-8,USD,transport,main_debit,False
+2025-11-27T20:38,KyivPass,-8,USD,transport,main_debit,False
+2025-11-28T07:03,Aroma Kava,-3.85,USD,coffee,main_debit,False
+2025-11-28T10:58,Uklon,-6.53,USD,transport,main_debit,False
+2025-11-29T11:50,Novus,-53.0,USD,groceries,main_debit,False
+2025-11-29T18:45,Zara,-116.5,USD,shopping,main_debit,False
+2025-11-30T19:06,Novus,-99.5,USD,groceries,main_debit,False
+2025-11-30T19:12,Puzata Hata,-12.0,USD,restaurants,main_debit,False
+2025-12-01T11:12,Rozetka,-156.0,USD,shopping,main_debit,False
+2025-12-01T11:29,Auchan,-101.0,USD,groceries,main_debit,False
+2025-12-01T20:57,Bolt,-11.13,USD,transport,main_debit,False
+2025-12-02T09:27,Blue Bottle,-6.19,USD,coffee,main_debit,False
+2025-12-02T15:18,Uklon,-4.55,USD,transport,main_debit,False
+2025-12-03T07:43,Aroma Kava,-3.0,USD,coffee,main_debit,False
+2025-12-03T15:19,KyivPass,-8,USD,transport,main_debit,False
+2025-12-03T18:31,Novus,-54.5,USD,groceries,main_debit,False
+2025-12-04T09:07,Blue Bottle,-5.22,USD,coffee,main_debit,False
+2025-12-04T13:16,Bolt,-4.76,USD,transport,main_debit,False
+2025-12-04T20:32,Silpo,-85.5,USD,groceries,main_debit,False
+2025-12-05T08:09,Blue Bottle,-6.17,USD,coffee,main_debit,False
+2025-12-05T16:38,Novus,-44.0,USD,groceries,main_debit,False
+2025-12-05T22:12,Uber Eats,-24.0,USD,delivery,main_debit,False
+2025-12-06T17:41,Puzata Hata,-17.0,USD,restaurants,main_debit,False
+2025-12-07T12:05,Internet KyivStar,-12,USD,utilities,main_debit,True
+2025-12-07T20:45,Comfy,-174.0,USD,shopping,main_debit,False
+2025-12-08T08:29,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2025-12-08T08:56,Blue Bottle,-4.93,USD,coffee,main_debit,False
+2025-12-08T11:05,Bolt,-5.77,USD,transport,main_debit,False
+2025-12-09T10:40,Lviv Croissants,-5.34,USD,coffee,main_debit,False
+2025-12-09T15:28,Auchan,-174.5,USD,groceries,main_debit,False
+2025-12-09T15:43,Vodokanal,-16.0,USD,utilities,main_debit,True
+2025-12-09T22:58,Glovo,-24.5,USD,delivery,main_debit,False
+2025-12-10T08:55,Aroma Kava,-3.32,USD,coffee,main_debit,False
+2025-12-10T15:02,Bolt,-9.9,USD,transport,main_debit,False
+2025-12-10T18:07,Novus,-28.0,USD,groceries,main_debit,False
+2025-12-11T09:50,Blue Bottle,-4.08,USD,coffee,main_debit,False
+2025-12-11T21:55,Puzata Hata,-17.5,USD,restaurants,main_debit,False
+2025-12-12T08:12,Aroma Kava,-3.72,USD,coffee,main_debit,False
+2025-12-12T11:33,Silpo,-47.5,USD,groceries,main_debit,False
+2025-12-13T11:24,Bookstore,-19.32,USD,entertainment,main_debit,False
+2025-12-13T16:00,Sportlife,-15,USD,subscriptions,main_debit,True
+2025-12-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2025-12-14T16:39,Netflix,-12,USD,subscriptions,main_debit,True
+2025-12-15T09:21,KyivEnergo,-58.0,USD,utilities,main_debit,True
+2025-12-15T10:13,Lviv Croissants,-3.21,USD,coffee,main_debit,False
+2025-12-15T22:00,Glovo,-15.5,USD,delivery,main_debit,False
+2025-12-16T09:34,Blue Bottle,-4.53,USD,coffee,main_debit,False
+2025-12-16T19:56,ATB,-75.0,USD,groceries,main_debit,False
+2025-12-16T21:36,KyivPass,-8,USD,transport,main_debit,False
+2025-12-17T08:33,Aroma Kava,-4.38,USD,coffee,main_debit,False
+2025-12-17T13:41,Zara,-115.5,USD,shopping,main_debit,False
+2025-12-18T09:22,Blue Bottle,-5.61,USD,coffee,main_debit,False
+2025-12-18T20:25,Uklon,-5.19,USD,transport,main_debit,False
+2025-12-19T08:40,Lviv Croissants,-3.0,USD,coffee,main_debit,False
+2025-12-19T17:02,Bolt,-3.22,USD,transport,main_debit,False
+2025-12-19T18:11,Auchan,-53.0,USD,groceries,main_debit,False
+2025-12-20T10:46,Kanapa,-27.0,USD,restaurants,main_debit,False
+2025-12-20T19:57,ATB,-78.0,USD,groceries,main_debit,False
+2025-12-21T15:03,Novus,-85.5,USD,groceries,main_debit,False
+2025-12-22T09:57,Blue Bottle,-5.11,USD,coffee,main_debit,False
+2025-12-22T11:39,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2025-12-22T13:48,ANC Pharmacy,-19.77,USD,health,main_debit,False
+2025-12-22T21:14,Silpo,-73.0,USD,groceries,main_debit,False
+2025-12-23T09:26,Lviv Croissants,-3.04,USD,coffee,main_debit,False
+2025-12-23T11:24,Silpo,-41.5,USD,groceries,main_debit,False
+2025-12-23T22:35,Uklon,-7.57,USD,transport,main_debit,False
+2025-12-24T07:50,Aroma Kava,-3.83,USD,coffee,main_debit,False
+2025-12-24T17:44,KyivPass,-8,USD,transport,main_debit,False
+2025-12-25T08:53,Aroma Kava,-3.83,USD,coffee,main_debit,False
+2025-12-25T09:10,KyivPass,-8,USD,transport,main_debit,False
+2025-12-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2025-12-25T17:46,Novus,-35.0,USD,groceries,main_debit,False
+2025-12-25T19:05,Kyivska Perepichka,-4.6,USD,restaurants,main_debit,False
+2025-12-26T09:53,Blue Bottle,-5.34,USD,coffee,main_debit,False
+2025-12-26T15:14,Apple One,-15,USD,subscriptions,main_debit,True
+2025-12-27T11:05,Kanapa,-37.5,USD,restaurants,main_debit,False
+2025-12-27T16:07,Silpo,-56.0,USD,groceries,main_debit,False
+2025-12-28T08:47,Spotify,-5,USD,subscriptions,main_debit,True
+2025-12-29T10:57,Lviv Croissants,-4.52,USD,coffee,main_debit,False
+2025-12-29T18:52,Zara,-145.5,USD,shopping,main_debit,False
+2025-12-29T21:21,Uber Eats,-39.0,USD,delivery,main_debit,False
+2025-12-30T09:12,Blue Bottle,-4.27,USD,coffee,main_debit,False
+2025-12-30T15:06,KyivPass,-8,USD,transport,main_debit,False
+2025-12-30T20:05,Bolt Food,-27.5,USD,delivery,main_debit,False
+2025-12-31T08:12,Aroma Kava,-3.97,USD,coffee,main_debit,False
+2025-12-31T10:05,Auchan,-119.0,USD,groceries,main_debit,False
+2026-01-01T09:20,Blue Bottle,-6.4,USD,coffee,main_debit,False
+2026-01-01T12:40,Glovo,-30.0,USD,delivery,main_debit,False
+2026-01-01T15:01,Spotify,-5,USD,subscriptions,main_debit,True
+2026-01-02T09:50,Aroma Kava,-3.36,USD,coffee,main_debit,False
+2026-01-02T21:01,ATB,-48.0,USD,groceries,main_debit,False
+2026-01-03T11:19,H&M,-33.0,USD,shopping,main_debit,False
+2026-01-03T21:13,Uber Eats,-19.5,USD,delivery,main_debit,False
+2026-01-04T15:28,ANC Pharmacy,-35.33,USD,health,main_debit,False
+2026-01-04T18:23,Auchan,-131.0,USD,groceries,main_debit,False
+2026-01-04T20:40,Bookstore,-8.75,USD,entertainment,main_debit,False
+2026-01-05T07:21,Aroma Kava,-4.07,USD,coffee,main_debit,False
+2026-01-05T13:39,Apple One,-15,USD,subscriptions,main_debit,True
+2026-01-05T22:48,Uklon,-7.47,USD,transport,main_debit,False
+2026-01-06T09:52,Lviv Croissants,-5.6,USD,coffee,main_debit,False
+2026-01-06T10:13,KyivPass,-8,USD,transport,main_debit,False
+2026-01-06T19:20,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2026-01-07T09:07,Aroma Kava,-4.02,USD,coffee,main_debit,False
+2026-01-07T16:20,Bolt,-4.37,USD,transport,main_debit,False
+2026-01-08T09:54,Lviv Croissants,-4.38,USD,coffee,main_debit,False
+2026-01-08T15:46,KyivPass,-8,USD,transport,main_debit,False
+2026-01-09T08:07,Blue Bottle,-5.53,USD,coffee,main_debit,False
+2026-01-09T12:39,ATB,-62.0,USD,groceries,main_debit,False
+2026-01-09T14:16,Internet KyivStar,-12,USD,utilities,main_debit,True
+2026-01-10T09:45,Novus,-82.5,USD,groceries,main_debit,False
+2026-01-10T18:41,Vodokanal,-29.5,USD,utilities,main_debit,True
+2026-01-10T22:32,Uber Eats,-36.0,USD,delivery,main_debit,False
+2026-01-11T20:25,Uber Eats,-15.0,USD,delivery,main_debit,False
+2026-01-12T08:34,Lviv Croissants,-4.31,USD,coffee,main_debit,False
+2026-01-12T09:35,Novus,-64.0,USD,groceries,main_debit,False
+2026-01-12T13:41,Netflix,-12,USD,subscriptions,main_debit,True
+2026-01-12T18:42,Bolt,-3.05,USD,transport,main_debit,False
+2026-01-13T09:15,Aroma Kava,-3.73,USD,coffee,main_debit,False
+2026-01-13T11:00,Uklon,-6.44,USD,transport,main_debit,False
+2026-01-13T21:51,KyivEnergo,-66.0,USD,utilities,main_debit,True
+2026-01-14T08:49,Lviv Croissants,-3.17,USD,coffee,main_debit,False
+2026-01-14T14:00,Credit Card Payment,-401.48,USD,credit_payment,main_debit,False
+2026-01-14T15:38,KyivPass,-8,USD,transport,main_debit,False
+2026-01-14T20:48,Auchan,-166.0,USD,groceries,main_debit,False
+2026-01-14T22:04,Uber Eats,-20.0,USD,delivery,main_debit,False
+2026-01-15T10:51,Lviv Croissants,-3.96,USD,coffee,main_debit,False
+2026-01-15T16:36,ATB,-72.0,USD,groceries,main_debit,False
+2026-01-15T23:39,Bolt Food,-10.0,USD,delivery,main_debit,False
+2026-01-16T09:19,KyivPass,-8,USD,transport,main_debit,False
+2026-01-16T09:37,Lviv Croissants,-4.7,USD,coffee,main_debit,False
+2026-01-16T13:02,Sportlife,-15,USD,subscriptions,main_debit,True
+2026-01-16T20:38,Silpo,-28.0,USD,groceries,main_debit,False
+2026-01-16T21:11,Glovo,-33.5,USD,delivery,main_debit,False
+2026-01-17T12:56,Bolt Food,-11.5,USD,delivery,main_debit,False
+2026-01-18T23:12,Glovo,-26.0,USD,delivery,main_debit,False
+2026-01-19T08:19,Blue Bottle,-5.04,USD,coffee,main_debit,False
+2026-01-19T14:32,Bolt,-11.63,USD,transport,main_debit,False
+2026-01-19T20:36,Uber Eats,-26.5,USD,delivery,main_debit,False
+2026-01-20T08:06,Blue Bottle,-5.4,USD,coffee,main_debit,False
+2026-01-20T17:14,KyivPass,-8,USD,transport,main_debit,False
+2026-01-20T18:55,Med Clinic,-139.5,USD,health,main_debit,False
+2026-01-22T08:53,Aroma Kava,-3.09,USD,coffee,main_debit,False
+2026-01-22T19:11,Auchan,-51.0,USD,groceries,main_debit,False
+2026-01-23T09:25,Lviv Croissants,-4.96,USD,coffee,main_debit,False
+2026-01-24T12:55,Auchan,-147.5,USD,groceries,main_debit,False
+2026-01-24T23:59,Glovo,-28.5,USD,delivery,main_debit,False
+2026-01-25T08:34,Silpo,-102.0,USD,groceries,main_debit,False
+2026-01-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2026-01-25T13:06,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2026-01-26T10:05,Bolt,-10.85,USD,transport,main_debit,False
+2026-01-26T21:51,Glovo,-34.5,USD,delivery,main_debit,False
+2026-01-27T08:12,Lviv Croissants,-4.57,USD,coffee,main_debit,False
+2026-01-27T16:00,Silpo,-65.0,USD,groceries,main_debit,False
+2026-01-28T08:26,Bolt,-4.33,USD,transport,main_debit,False
+2026-01-28T08:56,Lviv Croissants,-4.37,USD,coffee,main_debit,False
+2026-01-28T14:04,Auchan,-67.0,USD,groceries,main_debit,False
+2026-01-29T12:23,Novus,-29.0,USD,groceries,main_debit,False
+2026-01-30T07:43,Aroma Kava,-3.41,USD,coffee,main_debit,False
+2026-01-30T14:25,KyivPass,-8,USD,transport,main_debit,False
+2026-01-30T22:53,ATB,-16.0,USD,groceries,main_debit,False
+2026-01-31T21:18,Auchan,-167.0,USD,groceries,main_debit,False
+2026-02-01T14:59,Steam,-40.5,USD,entertainment,main_debit,False
+2026-02-02T09:29,Blue Bottle,-4.04,USD,coffee,main_debit,False
+2026-02-02T17:54,Bolt,-4.69,USD,transport,main_debit,False
+2026-02-03T09:21,Lviv Croissants,-5.63,USD,coffee,main_debit,False
+2026-02-03T17:40,Novus,-71.0,USD,groceries,main_debit,False
+2026-02-03T19:44,Uber Eats,-19.0,USD,delivery,main_debit,False
+2026-02-04T08:04,Lviv Croissants,-4.91,USD,coffee,main_debit,False
+2026-02-04T08:50,ATB,-54.5,USD,groceries,main_debit,False
+2026-02-04T10:36,Bookstore,-12.78,USD,entertainment,main_debit,False
+2026-02-04T15:59,Med Clinic,-73.0,USD,health,main_debit,False
+2026-02-05T09:51,Blue Bottle,-6.28,USD,coffee,main_debit,False
+2026-02-05T19:58,Uklon,-5.73,USD,transport,main_debit,False
+2026-02-06T09:28,Lviv Croissants,-5.94,USD,coffee,main_debit,False
+2026-02-06T10:23,KyivEnergo,-78.5,USD,utilities,main_debit,True
+2026-02-06T11:47,Kanapa,-62.5,USD,restaurants,main_debit,False
+2026-02-06T19:36,Internet KyivStar,-12,USD,utilities,main_debit,True
+2026-02-07T09:40,Vodokanal,-25.0,USD,utilities,main_debit,True
+2026-02-07T15:27,Novus,-96.0,USD,groceries,main_debit,False
+2026-02-07T17:13,Med Clinic,-168.0,USD,health,main_debit,False
+2026-02-07T20:07,Bookstore,-23.94,USD,entertainment,main_debit,False
+2026-02-07T22:17,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2026-02-08T19:47,Glovo,-18.0,USD,delivery,main_debit,False
+2026-02-09T08:34,Bolt,-7.31,USD,transport,main_debit,False
+2026-02-09T09:08,Blue Bottle,-5.56,USD,coffee,main_debit,False
+2026-02-10T10:23,Lviv Croissants,-5.53,USD,coffee,main_debit,False
+2026-02-10T15:23,KyivPass,-8,USD,transport,main_debit,False
+2026-02-11T08:19,Aroma Kava,-3.27,USD,coffee,main_debit,False
+2026-02-11T15:33,ATB,-56.0,USD,groceries,main_debit,False
+2026-02-11T17:46,Spotify,-5,USD,subscriptions,main_debit,True
+2026-02-12T07:19,Aroma Kava,-2.85,USD,coffee,main_debit,False
+2026-02-12T10:30,KyivPass,-8,USD,transport,main_debit,False
+2026-02-12T11:38,ATB,-26.5,USD,groceries,main_debit,False
+2026-02-13T10:41,Lviv Croissants,-3.89,USD,coffee,main_debit,False
+2026-02-13T21:51,KyivPass,-8,USD,transport,main_debit,False
+2026-02-14T12:26,Netflix,-12,USD,subscriptions,main_debit,True
+2026-02-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2026-02-15T20:52,Bolt Food,-12.5,USD,delivery,main_debit,False
+2026-02-15T22:57,Zara,-147.5,USD,shopping,main_debit,False
+2026-02-16T08:34,ATB,-49.0,USD,groceries,main_debit,False
+2026-02-16T10:31,Lviv Croissants,-5.56,USD,coffee,main_debit,False
+2026-02-17T22:06,Auchan,-96.0,USD,groceries,main_debit,False
+2026-02-18T08:08,Aroma Kava,-3.19,USD,coffee,main_debit,False
+2026-02-18T12:35,ANC Pharmacy,-47.1,USD,health,main_debit,False
+2026-02-18T15:39,ATB,-67.5,USD,groceries,main_debit,False
+2026-02-19T07:17,Aroma Kava,-4.31,USD,coffee,main_debit,False
+2026-02-19T10:04,ATB,-38.0,USD,groceries,main_debit,False
+2026-02-20T08:43,Blue Bottle,-5.39,USD,coffee,main_debit,False
+2026-02-20T14:23,H&M,-84.5,USD,shopping,main_debit,False
+2026-02-21T13:04,Auchan,-156.5,USD,groceries,main_debit,False
+2026-02-21T22:51,Uber Eats,-26.0,USD,delivery,main_debit,False
+2026-02-22T08:02,ANC Pharmacy,-39.13,USD,health,main_debit,False
+2026-02-22T18:18,Puzata Hata,-13.0,USD,restaurants,main_debit,False
+2026-02-23T08:25,Aroma Kava,-3.49,USD,coffee,main_debit,False
+2026-02-23T17:29,Silpo,-100.5,USD,groceries,main_debit,False
+2026-02-24T08:41,KyivPass,-8,USD,transport,main_debit,False
+2026-02-24T22:17,Auchan,-162.5,USD,groceries,main_debit,False
+2026-02-25T09:30,Lviv Croissants,-3.1,USD,coffee,main_debit,False
+2026-02-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2026-02-25T12:29,Cinema City,-9.5,USD,entertainment,main_debit,False
+2026-02-25T12:43,Bolt,-3.19,USD,transport,main_debit,False
+2026-02-25T21:17,ATB,-20.0,USD,groceries,main_debit,False
+2026-02-26T10:18,Lviv Croissants,-4.42,USD,coffee,main_debit,False
+2026-02-26T13:44,Glovo,-27.0,USD,delivery,main_debit,False
+2026-02-26T17:30,Silpo,-105.5,USD,groceries,main_debit,False
+2026-02-27T08:49,Lviv Croissants,-5.11,USD,coffee,main_debit,False
+2026-02-27T14:56,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2026-02-28T12:01,Kanapa,-26.5,USD,restaurants,main_debit,False
+2026-02-28T17:12,Apple One,-15,USD,subscriptions,main_debit,True
+2026-03-01T10:14,Silpo,-80.5,USD,groceries,main_debit,False
+2026-03-01T11:07,ANC Pharmacy,-8.45,USD,health,main_debit,False
+2026-03-01T19:08,Cinema City,-13.5,USD,entertainment,main_debit,False
+2026-03-01T23:23,Bolt Food,-25.0,USD,delivery,main_debit,False
+2026-03-02T08:51,Aroma Kava,-2.66,USD,coffee,main_debit,False
+2026-03-02T13:13,Puzata Hata,-13.0,USD,restaurants,main_debit,False
+2026-03-02T20:15,Silpo,-94.0,USD,groceries,main_debit,False
+2026-03-02T22:42,Bolt,-9.08,USD,transport,main_debit,False
+2026-03-03T09:10,Auchan,-79.0,USD,groceries,main_debit,False
+2026-03-03T09:35,Blue Bottle,-6.46,USD,coffee,main_debit,False
+2026-03-03T13:26,Bolt Food,-16.0,USD,delivery,main_debit,False
+2026-03-03T20:01,KyivPass,-8,USD,transport,main_debit,False
+2026-03-04T09:04,Aroma Kava,-2.88,USD,coffee,main_debit,False
+2026-03-04T10:03,Auchan,-112.5,USD,groceries,main_debit,False
+2026-03-04T15:48,Bolt,-7.15,USD,transport,main_debit,False
+2026-03-04T17:45,Kyivska Perepichka,-4.65,USD,restaurants,main_debit,False
+2026-03-04T19:54,Netflix,-12,USD,subscriptions,main_debit,True
+2026-03-05T13:16,ATB,-41.5,USD,groceries,main_debit,False
+2026-03-05T17:10,Internet KyivStar,-12,USD,utilities,main_debit,True
+2026-03-06T11:16,Bolt,-4.26,USD,transport,main_debit,False
+2026-03-07T16:00,ANC Pharmacy,-41.44,USD,health,main_debit,False
+2026-03-07T18:05,ATB,-55.5,USD,groceries,main_debit,False
+2026-03-07T19:13,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2026-03-08T14:58,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2026-03-08T19:32,Kanapa,-61.5,USD,restaurants,main_debit,False
+2026-03-09T08:54,Lviv Croissants,-4.35,USD,coffee,main_debit,False
+2026-03-10T09:26,Blue Bottle,-6.49,USD,coffee,main_debit,False
+2026-03-10T22:26,Glovo,-12.0,USD,delivery,main_debit,False
+2026-03-11T08:58,Aroma Kava,-4.14,USD,coffee,main_debit,False
+2026-03-12T08:02,Blue Bottle,-4.94,USD,coffee,main_debit,False
+2026-03-13T08:34,KyivPass,-8,USD,transport,main_debit,False
+2026-03-13T09:09,Blue Bottle,-6.48,USD,coffee,main_debit,False
+2026-03-13T11:29,Silpo,-33.5,USD,groceries,main_debit,False
+2026-03-14T10:08,Vodokanal,-26.5,USD,utilities,main_debit,True
+2026-03-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2026-03-14T21:41,Kanapa,-66.0,USD,restaurants,main_debit,False
+2026-03-14T22:23,Novus,-90.5,USD,groceries,main_debit,False
+2026-03-15T17:30,KyivEnergo,-80.5,USD,utilities,main_debit,True
+2026-03-16T09:17,Blue Bottle,-4.86,USD,coffee,main_debit,False
+2026-03-16T20:21,Uber Eats,-33.5,USD,delivery,main_debit,False
+2026-03-16T21:16,KyivPass,-8,USD,transport,main_debit,False
+2026-03-17T08:47,Novus,-79.0,USD,groceries,main_debit,False
+2026-03-17T18:40,KyivPass,-8,USD,transport,main_debit,False
+2026-03-18T07:07,Aroma Kava,-3.44,USD,coffee,main_debit,False
+2026-03-18T16:33,Puzata Hata,-14.5,USD,restaurants,main_debit,False
+2026-03-18T17:01,ATB,-28.0,USD,groceries,main_debit,False
+2026-03-19T08:05,Lviv Croissants,-5.41,USD,coffee,main_debit,False
+2026-03-19T10:22,KyivPass,-8,USD,transport,main_debit,False
+2026-03-19T12:17,Apple One,-15,USD,subscriptions,main_debit,True
+2026-03-20T09:32,Blue Bottle,-4.08,USD,coffee,main_debit,False
+2026-03-20T20:16,Bolt Food,-26.0,USD,delivery,main_debit,False
+2026-03-21T09:24,Cinema City,-8.5,USD,entertainment,main_debit,False
+2026-03-21T11:33,Rozetka,-81.0,USD,shopping,main_debit,False
+2026-03-22T11:19,H&M,-29.5,USD,shopping,main_debit,False
+2026-03-22T21:01,ATB,-56.0,USD,groceries,main_debit,False
+2026-03-23T08:47,KyivPass,-8,USD,transport,main_debit,False
+2026-03-24T07:30,Aroma Kava,-4.43,USD,coffee,main_debit,False
+2026-03-24T09:59,Uklon,-7.61,USD,transport,main_debit,False
+2026-03-25T09:07,Aroma Kava,-3.77,USD,coffee,main_debit,False
+2026-03-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2026-03-25T17:11,Uklon,-8.41,USD,transport,main_debit,False
+2026-03-26T09:01,Bolt,-6.92,USD,transport,main_debit,False
+2026-03-26T19:10,Uber Eats,-25.5,USD,delivery,main_debit,False
+2026-03-27T09:36,Auchan,-135.0,USD,groceries,main_debit,False
+2026-03-27T10:21,Comfy,-104.0,USD,shopping,main_debit,False
+2026-03-27T16:02,Spotify,-5,USD,subscriptions,main_debit,True
+2026-03-27T17:12,Bolt,-5.87,USD,transport,main_debit,False
+2026-03-28T20:39,Glovo,-21.5,USD,delivery,main_debit,False
+2026-03-29T19:06,Bookstore,-6.86,USD,entertainment,main_debit,False
+2026-03-29T21:39,Novus,-66.0,USD,groceries,main_debit,False
+2026-03-29T22:11,Puzata Hata,-9.5,USD,restaurants,main_debit,False
+2026-03-30T09:19,Lviv Croissants,-4.66,USD,coffee,main_debit,False
+2026-03-30T18:01,Novus,-95.0,USD,groceries,main_debit,False
+2026-03-31T08:57,Blue Bottle,-4.07,USD,coffee,main_debit,False
+2026-03-31T11:14,Uklon,-7.51,USD,transport,main_debit,False
+2026-03-31T16:36,Auchan,-161.0,USD,groceries,main_debit,False
+2026-04-01T10:04,Lviv Croissants,-3.97,USD,coffee,main_debit,False
+2026-04-01T22:54,H&M,-68.5,USD,shopping,main_debit,False
+2026-04-02T09:11,KyivPass,-8,USD,transport,main_debit,False
+2026-04-02T17:20,ATB,-57.5,USD,groceries,main_debit,False
+2026-04-02T22:02,Netflix,-12,USD,subscriptions,main_debit,True
+2026-04-03T08:25,Blue Bottle,-5.68,USD,coffee,main_debit,False
+2026-04-03T22:19,KyivPass,-8,USD,transport,main_debit,False
+2026-04-05T10:07,Cinema City,-11.5,USD,entertainment,main_debit,False
+2026-04-05T10:50,Silpo,-105.5,USD,groceries,main_debit,False
+2026-04-05T20:05,Comfy,-345.0,USD,shopping,main_debit,False
+2026-04-05T22:50,Kanapa,-29.5,USD,restaurants,main_debit,False
+2026-04-06T08:30,Aroma Kava,-4.24,USD,coffee,main_debit,False
+2026-04-06T13:47,Internet KyivStar,-12,USD,utilities,main_debit,True
+2026-04-06T16:25,Vodokanal,-21.5,USD,utilities,main_debit,True
+2026-04-06T20:05,KyivPass,-8,USD,transport,main_debit,False
+2026-04-07T10:10,Lviv Croissants,-3.63,USD,coffee,main_debit,False
+2026-04-08T10:39,Comfy,-125.5,USD,shopping,main_debit,False
+2026-04-08T15:37,KyivPass,-8,USD,transport,main_debit,False
+2026-04-09T07:30,Aroma Kava,-2.57,USD,coffee,main_debit,False
+2026-04-09T10:51,Bolt,-5.26,USD,transport,main_debit,False
+2026-04-09T11:12,ATB,-69.5,USD,groceries,main_debit,False
+2026-04-09T22:23,Kanapa,-45.5,USD,restaurants,main_debit,False
+2026-04-10T08:20,Blue Bottle,-5.78,USD,coffee,main_debit,False
+2026-04-10T17:52,Uklon,-8.63,USD,transport,main_debit,False
+2026-04-11T11:17,KyivEnergo,-86.0,USD,utilities,main_debit,True
+2026-04-11T12:53,Auchan,-89.5,USD,groceries,main_debit,False
+2026-04-12T14:03,Novus,-34.5,USD,groceries,main_debit,False
+2026-04-12T14:06,Steam,-21.5,USD,entertainment,main_debit,False
+2026-04-12T20:31,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2026-04-13T08:52,Blue Bottle,-5.67,USD,coffee,main_debit,False
+2026-04-13T13:07,Bolt,-8.03,USD,transport,main_debit,False
+2026-04-14T14:00,Credit Card Payment,-482.16,USD,credit_payment,main_debit,False
+2026-04-14T15:32,Bolt,-4.82,USD,transport,main_debit,False
+2026-04-14T22:01,Glovo,-20.5,USD,delivery,main_debit,False
+2026-04-15T09:38,Aroma Kava,-3.53,USD,coffee,main_debit,False
+2026-04-15T14:54,Uklon,-5.02,USD,transport,main_debit,False
+2026-04-16T08:08,Blue Bottle,-6.18,USD,coffee,main_debit,False
+2026-04-16T10:47,ATB,-39.0,USD,groceries,main_debit,False
+2026-04-16T12:08,Uklon,-6.94,USD,transport,main_debit,False
+2026-04-16T18:56,Spotify,-5,USD,subscriptions,main_debit,True
+2026-04-17T09:29,Lviv Croissants,-5.73,USD,coffee,main_debit,False
+2026-04-17T09:32,Silpo,-65.0,USD,groceries,main_debit,False
+2026-04-18T14:01,ATB,-18.0,USD,groceries,main_debit,False
+2026-04-18T17:37,Bookstore,-18.91,USD,entertainment,main_debit,False
+2026-04-18T23:47,Glovo,-16.5,USD,delivery,main_debit,False
+2026-04-20T09:17,Aroma Kava,-4.39,USD,coffee,main_debit,False
+2026-04-20T13:54,Auchan,-143.0,USD,groceries,main_debit,False
+2026-04-20T15:01,KyivPass,-8,USD,transport,main_debit,False
+2026-04-21T10:01,Lviv Croissants,-5.08,USD,coffee,main_debit,False
+2026-04-22T09:19,Aroma Kava,-4.2,USD,coffee,main_debit,False
+2026-04-22T21:30,Silpo,-31.0,USD,groceries,main_debit,False
+2026-04-23T08:41,Aroma Kava,-3.22,USD,coffee,main_debit,False
+2026-04-23T09:23,iCloud Storage,-3,USD,subscriptions,main_debit,True
+2026-04-23T15:11,Auchan,-57.0,USD,groceries,main_debit,False
+2026-04-23T19:46,Apple One,-15,USD,subscriptions,main_debit,True
+2026-04-23T20:08,Uber Eats,-24.5,USD,delivery,main_debit,False
+2026-04-23T20:23,KyivPass,-8,USD,transport,main_debit,False
+2026-04-24T08:07,Aroma Kava,-3.95,USD,coffee,main_debit,False
+2026-04-25T10:00,ACME Corp Salary,2400.0,USD,salary,main_debit,True
+2026-04-25T10:18,Novus,-35.5,USD,groceries,main_debit,False
+2026-04-27T08:56,Kyivska Perepichka,-4.37,USD,restaurants,main_debit,False
+2026-04-28T10:49,Lviv Croissants,-3.86,USD,coffee,main_debit,False
+2026-04-28T22:29,Auchan,-146.0,USD,groceries,main_debit,False
+2026-04-29T09:04,Lviv Croissants,-4.76,USD,coffee,main_debit,False
+2026-04-30T15:41,Silpo,-29.0,USD,groceries,main_debit,False
+2026-04-30T22:51,Glovo,-16.5,USD,delivery,main_debit,False
+2026-05-01T09:32,Blue Bottle,-5.38,USD,coffee,main_debit,False
+2026-05-01T15:44,KyivPass,-8,USD,transport,main_debit,False
+2026-05-02T20:12,Glovo,-15.5,USD,delivery,main_debit,False
+2026-05-03T22:21,ATB,-31.5,USD,groceries,main_debit,False
+2026-05-04T09:04,Rozetka,-160.5,USD,shopping,main_debit,False
+2026-05-04T12:57,Silpo,-43.0,USD,groceries,main_debit,False
+2026-05-05T08:38,Aroma Kava,-4.38,USD,coffee,main_debit,False
+2026-05-05T10:17,KyivPass,-8,USD,transport,main_debit,False
+2026-05-06T09:02,Aroma Kava,-3.13,USD,coffee,main_debit,False
+2026-05-06T11:53,KyivPass,-8,USD,transport,main_debit,False
+2026-05-06T14:31,KyivEnergo,-69.0,USD,utilities,main_debit,True
+2026-05-06T20:11,Auchan,-142.5,USD,groceries,main_debit,False
+2026-05-07T09:53,Aroma Kava,-2.74,USD,coffee,main_debit,False
+2026-05-07T13:23,Netflix,-12,USD,subscriptions,main_debit,True
+2026-05-07T20:37,Uber Eats,-25.0,USD,delivery,main_debit,False
+2026-05-07T20:40,Uklon,-3.93,USD,transport,main_debit,False
+2026-05-07T22:52,Novus,-70.5,USD,groceries,main_debit,False
+2026-05-08T08:04,Silpo,-46.0,USD,groceries,main_debit,False
+2026-05-08T09:05,Lviv Croissants,-4.22,USD,coffee,main_debit,False
+2026-05-08T19:22,Uklon,-4.67,USD,transport,main_debit,False
+2026-05-09T11:08,Apple One,-15,USD,subscriptions,main_debit,True
+2026-05-09T22:23,ATB,-28.5,USD,groceries,main_debit,False
+2026-05-10T09:34,ATB,-63.0,USD,groceries,main_debit,False
+2026-05-10T22:02,Bolt Food,-12.0,USD,delivery,main_debit,False
+2026-05-11T09:02,Aroma Kava,-4.15,USD,coffee,main_debit,False
+2026-05-11T21:53,Uklon,-6.09,USD,transport,main_debit,False
+2026-05-12T09:08,Lviv Croissants,-5.47,USD,coffee,main_debit,False
+2026-05-13T09:43,Blue Bottle,-4.21,USD,coffee,main_debit,False
+2026-05-13T11:08,Bolt,-9.46,USD,transport,main_debit,False
+2026-05-13T15:11,Novus,-31.0,USD,groceries,main_debit,False
+2026-05-14T07:38,Aroma Kava,-3.42,USD,coffee,main_debit,False
+2026-05-14T10:45,Silpo,-31.0,USD,groceries,main_debit,False
+2026-05-14T13:34,Uklon,-4.71,USD,transport,main_debit,False
+2026-05-14T14:00,Credit Card Payment,-50.0,USD,credit_payment,main_debit,False
+2026-05-14T21:14,Internet KyivStar,-12,USD,utilities,main_debit,True
+2026-05-14T21:56,Vodokanal,-28.0,USD,utilities,main_debit,True
+2026-05-15T09:32,Blue Bottle,-4.33,USD,coffee,main_debit,False
+2026-05-15T09:33,Mobile Lifecell,-8,USD,utilities,main_debit,True
+2026-05-15T12:59,KyivPass,-8,USD,transport,main_debit,False
+2026-05-15T22:28,Auchan,-81.5,USD,groceries,main_debit,False
+2026-05-16T20:14,Silpo,-66.5,USD,groceries,main_debit,False

@@ -1,0 +1,15 @@
+streamlit run app.py
+What's in the app:
+
+Chat tab
+
+Sidebar: architecture selector (Crew / Single Agent) with model info, Clear chat button
+Separate chat history per architecture — switching shows each one's own conversation
+After each response: expandable Trace with latency, input/output tokens, cost, route decision (crew), and per-agent tool breakdown
+Eval tab
+
+Three buttons: ▶ Baseline, ▶ Crew, ▶ Both
+Live progress bar + current query caption while running
+Summary table: tasks ok, avg latency, total cost, total tokens, fact score, route accuracy
+Per-item table: single-arch shows facts/route/latency/cost; both-arch shows side-by-side B… vs C… columns
+Expandable answers per architecture with ✓/✗ fact markers

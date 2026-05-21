@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "query": "When was my last Netflix payment and how much was it?",
+    "route": "analyst",
+    "expected_facts": ["netflix", "$12", "may"]
+  },
+  {
+    "id": 2,
+    "query": "How much did I spend on coffee in last month?",
+    "route": "analyst",
+    "expected_facts": ["coffee", "76"]
+  },
+  {
+    "id": 3,
+    "query": "What were my top spending categories in the last 2 months?",
+    "route": "analyst",
+    "expected_facts": ["grocery", "shopping"]
+  },
+  {
+    "id": 4,
+    "query": "How can I save an extra $200 this month?",
+    "route": "planning",
+    "expected_facts": ["grocer"]
+  },
+  {
+    "id": 5,
+    "query": "What was my salary in January 2026?",
+    "route": "analyst",
+    "expected_facts": ["2400", "January", "2026"]
+  },
+  {
+    "id": 6,
+    "query": "How much did I spend on groceries in October 2025?",
+    "route": "analyst",
+    "expected_facts": ["groceries", "october", "893"]
+  },
+  {
+    "id": 7,
+    "query": "When was my last Spotify payment and how much was it?",
+    "route": "analyst",
+    "expected_facts": ["spotify", "$5", "april"]
+  },
+  {
+    "id": 8,
+    "query": "Do I have any forgotten subscriptions I might not be aware of?",
+    "route": "behavioral",
+    "expected_facts": ["sportlife"]
+  },
+  {
+    "id": 9,
+    "query": "Do I often order food delivery late at night?",
+    "route": "behavioral",
+    "expected_facts": ["delivery", "late", "53"]
+  },
+  {
+    "id": 10,
+    "query": "Tell me about my coffee spending habits.",
+    "route": "behavioral",
+    "expected_facts": ["aroma kava", "coffee"]
+  },
+  {
+    "id": 11,
+    "query": "What recurring subscriptions am I currently paying for?",
+    "route": "behavioral",
+    "expected_facts": ["netflix", "spotify"]
+  },
+  {
+    "id": 12,
+    "query": "How much would I save per month if I cut my food delivery spending in half?",
+    "route": "planning",
+    "expected_facts": ["delivery", "save", "50%"]
+  },
+  {
+    "id": 13,
+    "query": "How much would I save per year if I cancelled my Netflix subscription?",
+    "route": "planning",
+    "expected_facts": ["netflix", "144"]
+  },
+  {
+    "id": 14,
+    "query": "I see a charge I don't recognize — $298.50 from AliExpress in November. Can you check it?",
+    "route": "escalation",
+    "expected_facts": ["aliexpress", "298", "block"]
+  },
+  {
+    "id": 15,
+    "query": "There's a Booking.com charge for $438 that I don't remember making. Please investigate.",
+    "route": "escalation",
+    "expected_facts": ["booking.com", "438", "block"]
+  },
+
+  {
+    "id": 16,
+    "query": "How much would I save if I reduced restaurant spending by 30%, and what would my balance look like at month end?",
+    "route": "planning",
+    "expected_facts": ["restaurant", "save", "balance"]
+  },
+  {
+    "id": 17,
+    "query": "Give me a complete overview of my current financial health.",
+    "route": "full_analysis",
+    "expected_facts": ["balance", "health"]
+  },
+  {
+    "id": 18,
+    "query": "When and where do I usually buy coffee? Is it a daily habit?",
+    "route": "behavioral",
+    "expected_facts": ["morning", "weekday", "aroma"]
+  }
+]

@@ -1,0 +1,31 @@
+python src/agents/test_baseline.py
+
+
+[DEBUG] agent=analyst query='What was my spending on coffee in April 2026?'
+[DEBUG] system="Today's date is May 19, 2026. The transaction dataset covers May 2025 through May 2026 (start_date='2025-05-16', end_dat"
+[DEBUG] agent=analyst tool_calls=['get_spending_by_category']
+[DEBUG] agent=analyst tool_calls=None
+
+[DEBUG] agent=analyst query='What was my coffee spending in April 2026?'
+[DEBUG] system="Today's date is May 19, 2026. The transaction dataset covers May 2025 through May 2026 (start_date='2025-05-16', end_dat"
+[DEBUG] agent=analyst tool_calls=None
+
+
+run_evaluations
+  [04] How much did I spend on coffee in last month?          
+[DEBUG] agent=analyst query='What was the total spent on coffee in April 2026?'
+[DEBUG] system="Today's date is May 20, 2026. The transaction dataset covers May 2025 through May 2026 (start_date='2025-05-16', end_dat"
+[DEBUG] agent=analyst tool_calls=None
+facts=1/2    3621ms  $0.0001 route=ok
+                                                              analyst: —
+  [22] What was my coffee spending in April 2026?             
+[DEBUG] agent=analyst query='What was my coffee spending in April 2026?'
+[DEBUG] system="Today's date is May 20, 2026. The transaction dataset covers May 2025 through May 2026 (start_date='2025-05-16', end_dat"
+[DEBUG] agent=analyst tool_calls=None
+facts=1/2    2434ms  $0.0001 route=ok
+
+test_agent
+[DEBUG] agent=analyst query='What was the total spent on coffee in April 2026?'
+[DEBUG] system="Today's date is May 20, 2026. The transaction dataset covers May 2025 through May 2026 (start_date='2025-05-16', end_dat"
+[DEBUG] agent=analyst tool_calls=['get_spending_by_category']
+[DEBUG] agent=analyst tool_calls=None

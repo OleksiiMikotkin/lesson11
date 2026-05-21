@@ -1,0 +1,26 @@
+.venv/
+env/
+venv/
+ENV/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE (VS Code / Cursor)
+.vscode/
+.cursor/
+.claude/
+.history/
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+.env
+.aws/
+
+htmlcov/
+.tox/
+.pytest_cache/
+output.txt

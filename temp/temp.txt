@@ -1,0 +1,129 @@
+Look at @temp/crew.py  and @temp/workers.py  and add new crew.py and agents-py files into src\agents\crew folder. Implement logic, note the requirements from @README.md . 
+
+For the finance crew, the router maps queries to agent subsets:
+
+Query type	Agents activated
+"How much on coffee last month?"	Analyst only
+"What subscriptions do I have?"	Behavioral only
+"Will I make it to month end?"	Planning only
+"I see an unknown charge"	Escalation only
+"Where can I save $200?"	Analyst + Behavioral (need stats + pattern data)
+"If I cut delivery by 50%, what do I save?"	Analyst + Planning
+"Full financial review"	Analyst + Behavioral + Planning
+The parallel execution is the key measurable advantage over baseline. A query needing Analyst + Behavioral + Planning runs those 3 agents simultaneously, then synthesizer aggregates. The baseline runs tools sequentially in a single loop — same total work, but serial.
+
+One important difference from the supply chain crew: the Escalation agent should be exclusive — if the router picks Escalation, it shouldn't also run Analyst/Behavioral/Planning in parallel. Fraud queries need a focused, empathetic response, not a combined financial review.
+
+Proposed routing decisions:
+
+
+***
+Agents:
+1. Analyst     → what happened        (data facts, data scope is filtered by date range)
+2. Behavioral  → why it happens       (pattern detection, data scope is whole dataset (no date params))
+3. Planning    → what to do next      (projections, simulations)
+4. Escalation  → flag & route fraud   (security, support)
+
+Analyst vs Behavioral
+Both agents answer financial questions but they operate on different axes:
+
+                Analyst                     Behavioral
+Question type	"What/how much?"            "Why/how often?"
+Data scope	    Filtered by date range      Whole dataset (no date params)
+Tools	        get_top_categories,         detect_subscriptions
+                get_transactions_in_period, detect_forgotten_subscriptions
+                get_spending_by_category,   analyze_late_night_delivery
+                get_recent_transactions	        analyze_weekend_spending
+                get_spending_by_merchant,   
+Output	        Concrete numbers for a period   Patterns and habits
+Analyst answers: "How much did I spend on coffee in May?" — it slices the data by date, filters by category/merchant, and returns totals.
+
+Behavioral answers: "Am I spending too much on delivery?" — it scans the entire transaction history looking for patterns: 53% of delivery orders are after 21:00, Sportlife hasn't charged you in 4 months, your weekend transactions average 76% more than weekdays.
+
+Why keep them separate? A query like "Where can I save $200?" (stats_and_advice route) runs both in parallel — Analyst fetches current spending totals by category while Behavioral simultaneously scans for forgotten subscriptions and impulse-spending patterns. The synthesizer then combines both into one recommendation. Running them in parallel is the key latency win over the baseline, which would call tools sequentially in a single loop.
+
+
+Tools by Agents:
+get_transactions_in_period      → Analyst, Behavioral, Planning (everyone needs raw data)
+get_top_categories              → Analyst
+get_spending_by_category        → Analyst, Planning
+get_spending_by_merchant        → Analyst, Behavioral
+get_recent_transactions         → Analyst, Escalation
+
+detect_subscriptions            → Behavioral
+detect_forgotten_subscriptions  → Behavioral
+analyze_late_night_delivery     → Behavioral
+analyze_weekend_spending        → Behavioral
+
+detect_suspicious_transactions  → Escalation
+
+simulate_savings                → Planning
+project_month_end_balance       → Planning
+
+Shared tools:
+
+Tool	Who shares it	Why
+get_transactions_in_period	Analyst + Behavioral + Planning	Base data layer — everyone filters by date
+get_spending_by_category	Analyst + Planning	Planning needs spending totals to project savings
+get_spending_by_merchant	Analyst + Behavioral	Behavioral needs merchant data to confirm delivery/weekend patterns
+get_recent_transactions	Analyst + Escalation	Escalation needs recent transactions to spot fresh suspicious charges
+Exclusively owned:
+
+
+
+
+
+***
+OLD
+gpt
+detect_forgotten_subscriptions
+analyze_weekend_spending
+analyze_late_night_delivery
+detect_suspicious_transactions
+
+<list1>
+get_spending_by_category
+get_top_categories
+get_last_transaction
+get_transactions_in_period
+detect_subscriptions
+detect_forgotten_subscriptions
+analyze_delivery_spending
+analyze_weekend_spending
+simulate_savings
+project_month_end_balance
+detect_suspicious_transactions
+</list1>
+
+claude
+<list2>
+get_transactions_in_period
+--get_top_categories
+get_spending_by_category
+get_spending_by_merchant
+get_recent_transactions
+
+detect_subscriptions
+detect_forgotten_subscriptions
+analyze_late_night_delivery
+analyze_weekend_spending
+detect_suspicious_transactions
+
+simulate_savings
+project_month_end_balance
+</list2>
+
+
+
+1 [Analytics Agent]      # "What?" questions — statistics, facts
+2 [Advisor Agent]        # "How?" questions — recommendations
+3 [Fraud/Escalation Agent] # suspicious foreign charges, support
+
+1 Analyst → what has happend
+2 Behavioral → why that happens
+3 Planning → what to do
+
+
+Analyst → что произошло
+Behavioral → почему происходит
+Planning → что делать дальше

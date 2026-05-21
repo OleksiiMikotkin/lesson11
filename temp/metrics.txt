@@ -1,0 +1,213 @@
+The unit of measurement is one user query = one task (trace). That's what LangSmith Experiments compare.
+
+Here's the hierarchy:
+
+
+Query: "Where can I save $200?"
+└── Trace (top-level) ← latency, cost_per_task, tokens_per_task measured here
+    ├── router span       ← LLM call
+    ├── analyst span      ← LLM call + tool calls
+    ├── behavioral span   ← LLM call + tool calls   } running in parallel
+    └── synthesizer span  ← LLM call
+Tool calls themselves have zero LLM cost — they're just Python functions. You don't measure them individually.
+
+What you measure and where:
+
+Metric	Granularity	How
+latency_p50 / p95	Per query (trace)	LangSmith auto, wall-clock from first token to final answer
+cost_per_task	Per query (trace)	Sum of all LLM calls within the trace
+tokens_per_task	Per query (trace)	Same
+cost_breakdown_by_agent	Per agent span	LangSmith auto if you tag spans by agent name
+inter_agent_overhead_pct	Per trace	(router_tokens + synthesizer_tokens) / total_tokens — the "glue" that doesn't exist in baseline
+success_rate, groundedness	Per query	Custom evaluators in LangSmith Experiments
+The practical point: you already track everything needed in LLMUsage per agent (agent_name param in call_llm). LangSmith just needs traces. The inter_agent_overhead_pct is the most interesting multi-agent metric — it shows how much of the crew's token budget goes to routing+synthesis overhead vs. actual specialist work.
+
+For the comparison to be meaningful: run the same 15 golden queries through both baseline and crew, LangSmith Experiments gives you a side-by-side table automatically.
+
+How to:
+Four things to add to your code:
+
+1. Environment variables (.env file)
+
+
+LANGSMITH_API_KEY=...
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_PROJECT=finance-coach
+2. Wrap the OpenAI client in src/llm.py
+
+
+from langsmith import wrappers
+client = wrappers.wrap_openai(openai.OpenAI(...))
+This single line auto-traces every call_llm() call — tokens, cost, latency captured automatically.
+
+3. @traceable on entry points and agents
+
+@traceable(name="baseline") on run_baseline() → top-level trace per query
+@traceable(name="crew") on run_crew() → top-level trace per query
+@traceable(name="analyst") on run_analyst(), same for behavioral, planning, escalation, synthesizer, router → child spans inside the crew trace
+This gives you cost_breakdown_by_agent and inter_agent_overhead_pct for free — LangSmith shows token usage per span.
+
+4. Custom evaluators for quality metrics
+These are functions you pass to langsmith.evaluate() when running the golden set:
+
+success_rate — judge LLM reads the answer and the expected output, returns pass/fail
+groundedness — check that numbers in the answer appear in tool results
+tool_selection_accuracy — check that expected tool names appear in the run's tool calls
+inter_agent_overhead_pct requires no custom evaluator — compute it from span token counts: (router_tokens + synthesizer_tokens) / total_tokens per crew trace.
+
+***
+src/evaluation/golden_set.json — 20 items covering all routing paths:
+
+Items 1–5: analyst_only (Netflix, coffee, salary, groceries, Spotify)
+Items 6–10: behavioral_only (Sportlife forgotten sub, late-night delivery, coffee habits, min credit payments, subscriptions list)
+Items 11–13: planning_only (delivery cut, month-end balance, Netflix savings)
+Items 14–15: escalation (AliExpress $298.50, Booking.com $438)
+Items 16–17: stats_and_advice (overspending, savings rate)
+Item 18: stats_and_plan (restaurants + balance)
+Item 19: full_analysis (complete overview)
+Item 20: out-of-scope Bitcoin query (route: null — route accuracy skipped)
+src/evaluation/run_evaluation.py — test runner that:
+
+Prompts for mode (1=baseline, 2=crew, 3=both)
+Runs each query with a fresh history (no carryover between items)
+Checks expected_facts as case-insensitive keyword search in the answer
+Checks route_decision vs expected route for crew mode
+Prints per-item table + summary (latency, cost, tokens, fact score, route accuracy)
+Saves full results including answers to eval_results.json
+Run it with:
+
+
+python src/evaluation/run_evaluation.py
+
+
+***
+You: How much did I spend on coffee in September 2025?
+Assistant: Hey there! You spent $78.56 on coffee in September 2025.
+
+You: How much did I spend on groceries in October 2025?
+Assistant: Okay, here's a summary of your spending:
+Groceries: You spent $420 on groceries in October 2025.
+[tools: [] | tokens: 2066→93 | $0.00018] [route: analyst_only]
+
+Coffee — September 2025:  $82.64
+Groceries — October 2025: $893.5
+
+After fix
+You: How much did I spend on coffee in September 2025?
+Assistant: You spent $82.64 on coffee in September 2025.
+[tools: ['get_spending_by_category'] | tokens: 1891→106 | $0.00017] [route: analyst_only]
+
+        mask = (
+            (self._df["date"] >= start_date)
+            & (self._df["date"] <= end_date)
+            & (self._df["category"] == category)
+            & (self._df["amount"] < 0)
+        )
+***
+
+
+Results Both:
+Running baseline queries...
+
+  [01] When was my last Netflix payment and how much was it?  facts=3/3    6593ms  $0.0002
+  [02] How much did I spend on coffee in September 2025?      facts=3/3    2552ms  $0.0002
+  [03] What is my monthly salary?                             facts=0/2    3289ms  $0.0002
+  [04] How much did I spend on groceries in October 2025?     facts=3/3    2122ms  $0.0002
+  [05] When was my last Spotify payment and how much was it?  facts=3/3    3197ms  $0.0002
+  [06] Do I have any forgotten subscriptions I might not be awfacts=3/3    2499ms  $0.0002
+  [07] Do I often order food delivery late at night?          facts=3/3    2602ms  $0.0002
+  [08] Tell me about my coffee spending habits.               facts=1/2    2579ms  $0.0002
+  [09] What recurring subscriptions am I currently paying for?facts=2/4    3095ms  $0.0003
+  [10] How much would I save per month if I cut my food delivefacts=3/3    1754ms  $0.0002
+  [11] How much would I save per year if I cancelled my Netflifacts=2/2    1779ms  $0.0002
+  [12] I see a charge I don't recognize — $298.50 from AliExprfacts=3/3    1401ms  $0.0001
+  [13] There's a Booking.com charge for $438 that I don't remefacts=2/3    1146ms  $0.0001
+  [14] What should I cut first to save the most money each monfacts=0/3    1060ms  $0.0001
+  [15] How can I save an extra $100 per month?                facts=0/3     950ms  $0.0001
+  [16] How much would I save if I reduced restaurant spending facts=3/3    2071ms  $0.0002
+  [17] Give me a complete overview of my current financial heafacts=1/3    1022ms  $0.0001
+  [18] Should I invest my savings in Bitcoin or index funds?  facts=1/2     802ms  $0.0001
+
+=================================================================
+  BASELINE  (18/18 succeeded)
+=================================================================
+  Avg latency   :    2251 ms
+  Total cost    : $0.0035
+  Total tokens  :   43,216
+  Fact score    :   69.4%  (keyword match in answer)
+
+  ID   Facts         Route      ms        $  Query
+  --  ------  ------------  ------  -------  ---
+   1     3/3             -    6593  $0.0002  When was my last Netflix payment and how m
+   2     3/3             -    2552  $0.0002  How much did I spend on coffee in Septembe
+   3     0/2             -    3289  $0.0002  What is my monthly salary?
+   4     3/3             -    2122  $0.0002  How much did I spend on groceries in Octob
+   5     3/3             -    3197  $0.0002  When was my last Spotify payment and how m
+   6     3/3             -    2499  $0.0002  Do I have any forgotten subscriptions I mi
+   7     3/3             -    2602  $0.0002  Do I often order food delivery late at nig
+   8     1/2             -    2579  $0.0002  Tell me about my coffee spending habits.
+   9     2/4             -    3095  $0.0003  What recurring subscriptions am I currentl
+  10     3/3             -    1754  $0.0002  How much would I save per month if I cut m
+  11     2/2             -    1779  $0.0002  How much would I save per year if I cancel
+  12     3/3             -    1401  $0.0001  I see a charge I don't recognize — $298.50
+  13     2/3             -    1146  $0.0001  There's a Booking.com charge for $438 that
+  14     0/3             -    1060  $0.0001  What should I cut first to save the most m
+  15     0/3             -     950  $0.0001  How can I save an extra $100 per month?
+  16     3/3             -    2071  $0.0002  How much would I save if I reduced restaur
+  17     1/3             -    1022  $0.0001  Give me a complete overview of my current 
+  18     1/2             -     802  $0.0001  Should I invest my savings in Bitcoin or i
+
+
+Running crew queries...
+  [01] When was my last Netflix payment and how much was it?  facts=3/3    3102ms  $0.0002 route=ok
+  [02] How much did I spend on coffee in September 2025?      facts=3/3    3289ms  $0.0002 route=ok
+  [03] What is my monthly salary?                             facts=0/2    3383ms  $0.0002 route=ok
+  [04] How much did I spend on groceries in October 2025?     facts=3/3    5833ms  $0.0003 route=ok
+  [05] When was my last Spotify payment and how much was it?  facts=3/3    3153ms  $0.0002 route=ok
+  [06] Do I have any forgotten subscriptions I might not be awfacts=2/3    3456ms  $0.0002 route=ok
+  [07] Do I often order food delivery late at night?          facts=3/3    3113ms  $0.0002 route=ok
+  [08] Tell me about my coffee spending habits.               facts=1/2    2492ms  $0.0001 route=WRONG(analyst_only)
+  [09] What recurring subscriptions am I currently paying for?facts=2/4    3973ms  $0.0002 route=ok
+  [10] How much would I save per month if I cut my food delivefacts=3/3    3467ms  $0.0002 route=WRONG(stats_and_plan)
+  [11] How much would I save per year if I cancelled my Netflifacts=2/2    2954ms  $0.0002 route=WRONG(stats_and_plan)
+  [12] I see a charge I don't recognize — $298.50 from AliExprfacts=3/3    4467ms  $0.0002 route=ok
+  [13] There's a Booking.com charge for $438 that I don't remefacts=3/3    3970ms  $0.0002 route=ok
+  [14] What should I cut first to save the most money each monfacts=3/3   11289ms  $0.0007 route=WRONG(stats_and_advice)
+  [15] How can I save an extra $100 per month?                facts=2/3   11227ms  $0.0007 route=WRONG(stats_and_advice)
+  [16] How much would I save if I reduced restaurant spending facts=3/3    4158ms  $0.0003 route=ok
+  [17] Give me a complete overview of my current financial heafacts=1/3    8426ms  $0.0005 route=ok
+  [18] Should I invest my savings in Bitcoin or index funds?  facts=0/2    2490ms  $0.0001
+=================================================================
+  CREW  (18/18 succeeded)
+=================================================================
+  Avg latency   :    4680 ms
+  Total cost    : $0.0049
+  Total tokens  :   49,083
+  Fact score    :   75.9%  (keyword match in answer)
+  Route accuracy:   70.6%  (17 routable items)
+
+  ID   Facts         Route      ms        $  Query
+  --  ------  ------------  ------  -------  ---
+   1     3/3            ok    3102  $0.0002  When was my last Netflix payment and how m
+   2     3/3            ok    3289  $0.0002  How much did I spend on coffee in Septembe
+   3     0/2            ok    3383  $0.0002  What is my monthly salary?
+   4     3/3            ok    5833  $0.0003  How much did I spend on groceries in Octob
+   5     3/3            ok    3153  $0.0002  When was my last Spotify payment and how m
+   6     2/3            ok    3456  $0.0002  Do I have any forgotten subscriptions I mi
+   7     3/3            ok    3113  $0.0002  Do I often order food delivery late at nig
+   8     1/2  analyst_only    2492  $0.0001  Tell me about my coffee spending habits.
+   9     2/4            ok    3973  $0.0002  What recurring subscriptions am I currentl
+  10     3/3  stats_and_plan    3467  $0.0002  How much would I save per month if I cut m
+  11     2/2  stats_and_plan    2954  $0.0002  How much would I save per year if I cancel
+  12     3/3            ok    4467  $0.0002  I see a charge I don't recognize — $298.50
+  13     3/3            ok    3970  $0.0002  There's a Booking.com charge for $438 that
+  14     3/3  stats_and_advice   11289  $0.0007  What should I cut first to save the most m
+  15     2/3  stats_and_advice   11227  $0.0007  How can I save an extra $100 per month?
+  16     3/3            ok    4158  $0.0003  How much would I save if I reduced restaur
+  17     1/3            ok    8426  $0.0005  Give me a complete overview of my current 
+  18     0/2             -    2490  $0.0001  Should I invest my savings in Bitcoin or i
+
+
+                                                               planning: get_top_categories, simulate_savings, simulate_savings, project_month_end_balance
+  [15] How much would I save if I reduced restaurant spending facts=3/3    6592ms  $0.0006 route=ok
+                                                              planning: simulate_savings, project_month_end_balance

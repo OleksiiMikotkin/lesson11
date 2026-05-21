@@ -1,0 +1,46 @@
+How much did I spend on coffee last month?
+What are my top 5 spending categories for this month?
+When was my last Netflix payment and how much was it?
+
+
+You: What are my top 5 spending categories for 2025 year? 
+Assistant: I am sorry, I cannot look into the future. Please provide a date range in the past.
+Added date time to model.
+
+***
+Baseline
+You: When was my last Netflix payment and how much was it?                                         
+Assistant: Your last Netflix payment was on May 10, 2026 for $12.
+[tools: ['get_transactions_in_period'] | tokens: 2711→56 | $0.00022]
+Added parameter to get_transactions_in_period — merchant: 
+
+Agents
+You: When was my last Netflix payment and how much was it?
+Assistant: I'm sorry, I can't filter your transactions to find your last Netflix payment.
+However, I can help you with debt repayment strategies, overdraft protection, budgeting, and fraud monitoring.
+[tools: ['get_recent_transactions'] | tokens: 1843→99 | $0.00017] [route: analyst_only]
+
+
+I have a question for model - When was my last Netflix payment and how much was it?.
+Baseline uses get_transactions_in_period with mercant filter. 
+Agent mode uses get_recent_transactions tool and has no answer.
+
+What can you suggest - add mercant parameter to get_recent_transactions or change tool's description for get_transactions_in_period - to say that tool can be used to find recent transactions?
+
+Solution 1 - added text to tool description-
+"Also use this to find the most recent transaction from a specific merchant "
+Solution 2 - added current date to agentss system prompts.
+
+You: When was my last Netflix payment and how much was it?
+Assistant: Your last Netflix payment was on May 7th for $12.
+[tools: ['get_transactions_in_period'] | tokens: 2187→103 | $0.00019] [route: analyst_only]
+
+***
+
+
+How much did I spend on coffee last week?
+
+You: There is less money on my card. On AliExpress.com on November 2, I did not make this transaction
+Assistant: I understand your concern about the transaction on AliExpress.com.
+I recommend that you block your card immediately in the app: Cards → this card → Block. Then, contact our support team via the in-app chat, they are best equipped to handle disputed transactions.
+I can also show you your recent transactions on that account to help you identify any other suspicious activity.
